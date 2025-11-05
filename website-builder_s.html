@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Sitio web profesional en 24h - GRATIS con la compra de un plan de hosting anual. Diseño responsive, Optimización SEO.">
+    <meta name="keywords" content="strona internetowa, website builder, kreator stron, profesjonalna strona">
+    <link rel="canonical" href="https://stackweb.pl/website-builder_p.html">
+    <meta name="robots" content="index, follow">
+    <title>Sitio Web Profesional en 24h - GRATIS | StackWeb</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+    <link rel="preload stylesheet" href="assets/css/plugins.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/style.css?v=2025.27" as="style">
+    <style>
+        * {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif !important;
+        }
+        .fa, .fas, .far, .fal, .fab, .fad, .fat, [class*="fa-"] {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands", "Font Awesome 5 Free", "Font Awesome 5 Pro", "Font Awesome 5 Brands", "FontAwesome" !important;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0774FF 0%, #033AA7 100%);
+            padding: 180px 0 100px;
+            color: white;
+            text-align: center;
+        }
+        .hero-section h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .hero-section .subtitle {
+            font-size: 24px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        .special-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .price-box {
+            background: rgba(255,255,255,0.15);
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 16px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 40px auto;
+        }
+        .price-box .label {
+            font-size: 18px;
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+        .price-box .price {
+            font-size: 56px;
+            font-weight: 700;
+            color: #FFD700;
+        }
+        .cta-button {
+            background: white;
+            color: #0774FF;
+            padding: 18px 50px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            color: #0774FF;
+        }
+        .features-section {
+            padding: 80px 0;
+            background: white;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .feature-item {
+            text-align: center;
+        }
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #0774FF 0%, #033AA7 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        .feature-icon i {
+            font-size: 36px;
+            color: white;
+        }
+        .feature-item h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .feature-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .included-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        .included-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .included-item {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+        .included-item i {
+            font-size: 32px;
+            color: #0774FF;
+            margin-bottom: 15px;
+        }
+        .included-item h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .process-section {
+            padding: 80px 0;
+            background: white;
+        }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .step-item {
+            text-align: center;
+            position: relative;
+        }
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: #0774FF;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        .step-item h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .cta-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0774FF 0%, #033AA7 100%);
+            color: white;
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER AREA -->
+    <header class="rts-header style-one header__default header--sticky">
+        <div class="rts-ht rts-ht__bg">
+            <div class="container">
+                <div class="row">
+                    <div class="rts-ht__wrapper">
+                        <div class="rts-ht__promo">
+                            <p><img class="icon" src="assets/images/icon/tag--group.svg" alt="">
+                                <strong>Promo:</strong> 30% de descuento en tu primera compra + hosting desde <strong class="promo-price">4,99 €/mes</strong>
+                            </p>
+                        </div>
+                        <div class="rts-ht__links">
+                            <div class="live-chat-has-dropdown">
+                                <a href="#" class="live__chat"><img src="assets/images/icon/forum.svg" alt="" class="icon">Chat en vivo</a>
+                            </div>
+                            <div class="header-separator"></div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://webmail.polcloud.eu" class="login__link" target="_blank"><img src="assets/images/icon/email.svg" alt="" class="icon">Webmail</a>
+                            </div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://polcloud.eu/index.php?rp=/login" class="login__link login__link--primary"><img src="assets/images/icon/person.svg" alt="" class="icon">Iniciar sesión</a>
+                            </div>
+                            <div class="easy-language-switcher switcher-list-content">
+                                <form action="#" id="easy_language_switcher_form" class="easy_language_switcher_form">
+                                    <button type="button" class="easy-language-switcher-toggle">
+                                        <img src="assets/images/flags/es.svg" alt="Español" class="flag-icon-inline">
+                                        <span class="language-code">PL</span>
+                                        <span class="dropdown-icon"></span>
+                                    </button>
+                                    <ul class="easy-language-switcher-select list has-flag">
+                                        <li data-language="pl" class="language-option active">
+                                            <img src="assets/images/flags/es.svg" alt="Polish" class="flag-icon">
+                                            <span>Español</span>
+                                        </li>
+                                        <li data-language="en" class="language-option">
+                                            <img src="assets/images/flags/gb.svg" alt="English" class="flag-icon">
+                                            <span>English</span>
+                                        </li>
+                                        <li data-language="de" class="language-option">
+                                            <img src="assets/images/flags/de.svg" alt="German" class="flag-icon">
+                                            <span>Deutsch</span>
+                                        </li>
+                                        <li data-language="es" class="language-option">
+                                            <img src="assets/images/flags/es.svg" alt="Spanish" class="flag-icon">
+                                            <span>Español</span>
+                                        </li>
+                                    </ul>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="rts-header__wrapper">
+                    <div class="rts-header__logo">
+                        <a href="index-es.html" class="site-logo">
+                            <img class="logo-white" src="assets/images/logo/stackweb-logo.png" alt="StackWeb">
+                            <img class="logo-dark" src="assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                    </div>
+                    <nav class="rts-header__menu" id="mobile-menu">
+                        <div class="hostie-menu">
+                            <ul class="list-unstyled hostie-desktop-menu">
+                                <li class="menu-item hostie-has-dropdown mega-menu">
+                                    <a href="#" class="hostie-dropdown-main-element">Hosting</a>
+                                    <div class="rts-mega-menu">
+                                        <div class="wrapper">
+                                            <div class="row g-0">
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="hosting_s.html"><img src="assets/images/mega-menu/shared-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting Web</p><span>Hosting rápido y confiable</span></div></a></li>
+                                                        <li><a href="wordpress-hosting_s.html"><img src="assets/images/mega-menu/wordpress-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting WordPress</p><span>Optimizado para WordPress</span></div></a></li>
+                                                        <li><a href="vps-hosting_s.html"><img src="assets/images/mega-menu/vps-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting VPS</p><span>Control total y potencia</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="reseller-hosting.html"><img src="assets/images/mega-menu/reseller-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting Reseller</p><span>Vende hosting bajo tu propia marca</span></div></a></li>
+                                                        <li><a href="dedicated-hosting.html"><img src="assets/images/mega-menu/dedicated-hosting-icon.svg" alt="icon"><div class="info"><p>Servidor Dedicado</p><span>100% recursos solo para ti</span></div></a></li>
+                                                        <li><a href="cloud-hosting.html"><img src="assets/images/mega-menu/cloud-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting en la Nube</p><span>Escalabilidad y alta disponibilidad</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Email</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="email-hosting_s.html">Hosting de Correo Estándar</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-business_s.html">Microsoft 365 Business</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-unlimited_s.html">Microsoft 365 Unlimited</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Dominios</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="domain-checker.html">Verificar Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="domain-registration.html">Registrar Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="domain-transfer.html">Transfer Dominios</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="whois.html">Whois</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Certificados SSL</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html">Resumen SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#letsencrypt">Let's Encrypt (Gratis)</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#positivessl">Comodo PositiveSSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#ovssl">Comodo OV SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#evssl">Comodo EV SSL</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Soporte</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="help/index-es.html">Centro de Ayuda</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="contact-es.html">Contacto</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="data-center.html">Centros de Datos</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="rts-header__right">
+                        <div class="easy-currency-switcher switcher-list-content">
+                            <form action="#" id="easy_currency_switcher_form" class="easy_currency_switcher_form">
+                                <button type="button" class="easy-currency-switcher-toggle"><span class="currency-code"></span> <span class="dropdown-icon"></span></button>
+                                <ul class="easy-currency-switcher-select list has-flag"></ul>
+                            </form>
+                        </div>
+                        <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER AREA END -->
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="special-badge">
+                <i class="fa-solid fa-gift"></i> OFERTA ESPECIAL
+            </div>
+            <h1>Sitio Web Profesional en 24h</h1>
+            <p class="subtitle"><strong>GRATIS</strong> con la compra de un plan de hosting anual</p>
+            
+            <div class="price-box">
+                <div class="label">VALOR</div>
+                <div class="price">199 €</div>
+            </div>
+            
+            <a href="#como-funciona" class="cta-button">¿Cómo funciona? <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>En el paquete:</h2>
+                <p>Todo lo que necesitas para una presencia online profesional</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3>5 páginas esenciales</h3>
+                    <p>Inicio, Acerca de, Servicios, Contacto y una página adicional de tu elección</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3>Diseño responsive</h3>
+                    <p>Tu sitio web se verá genial en todos los dispositivos - teléfono, tablet, ordenador</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Optimización SEO</h3>
+                    <p>Optimización básica para motores de búsqueda de Google para que tu sitio sea fácilmente encontrado</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <h3>Páginas adicionales: 19,99 €/cada una</h3>
+                    <p>Necesitas más páginas? Añádelas a un precio asequible</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="included-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Qué más obtienes?</h2>
+            </div>
+            
+            <div class="included-grid">
+                <div class="included-item">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h4>Entrega rápida</h4>
+                    <p>Tu sitio web estará listo en 24 horas después de recibir los materiales</p>
+                </div>
+                
+                <div class="included-item">
+                    <i class="fa-solid fa-palette"></i>
+                    <h4>Diseño profesional</h4>
+                    <p>Diseño moderno y limpio adaptado a tu industria</p>
+                </div>
+                
+                <div class="included-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Formulario de contacto</h4>
+                    <p>Funkcjonalny Formulario de contacto z zabezpieczeniem antyspamowym</p>
+                </div>
+                
+                <div class="included-item">
+                    <i class="fa-solid fa-lock"></i>
+                    <h4>Certificado SSL GRATIS</h4>
+                    <p>Conexión HTTPS segura para tu sitio web</p>
+                </div>
+                
+                <div class="included-item">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h4>Optimización de velocidad</h4>
+                    <p>Sitio web optimizado para velocidad de carga</p>
+                </div>
+                
+                <div class="included-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <h4>Soporte técnico</h4>
+                    <p>30 días de soporte técnico después del lanzamiento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section" id="jak-to-dziala">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Cómo funciona?</h2>
+                <p>Proceso simple de 4 pasos</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h4>Elige hosting</h4>
+                    <p>Compra plan de hosting anual</p>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h4>Envía materiales</h4>
+                    <p>Logo, textos, fotos</p>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h4>Espera 24h</h4>
+                    <p>Creamos tu sitio web</p>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <h4>Listo!</h4>
+                    <p>Sitio web online y funcionando</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Listo para un sitio web profesional?</h2>
+            <p>Aprovecha la oferta y obtén un sitio web valorado en 199 € completamente gratis!</p>
+            <a href="hosting_s.html" class="cta-button">Ver planes de hosting <i class="fa-solid fa-arrow-right"></i></a>
+            <p style="margin-top: 30px; font-size: 14px; opacity: 0.8;">
+                <i class="fa-solid fa-info-circle"></i> Dostępne do dodania w koszyku con la compra de un plan de hosting anual
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="rts-footer site-footer-one section__padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-5 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget w-280">
+                        <a href="index-es.html" aria-label="main page link" class="footer__logo">
+                            <img src="assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                        <p class="brand-desc">Nuestra misión es hacer la vida más fácil para creadores de sitios web y pequeñas empresas.</p>
+                        <div class="footer-contact-email">
+                            <img src="assets/images/icon/email.svg" alt="">
+                            <a href="mailto:info@stackweb.uk">info@stackweb.uk</a>
+                        </div>
+                        <div class="separator site-default-border"></div>
+                        <div class="payment__method">
+                            <h6>Métodos de Pago</h6>
+                            <ul>
+                                <li><img src="assets/images/payment/visa.svg" alt="Visa"></li>
+                                <li><img src="assets/images/payment/master-card.svg" alt="Mastercard"></li>
+                                <li><img src="assets/images/payment/paypal.svg" alt="PayPal"></li>
+                                <li><img src="assets/images/payment/american-express.svg" alt="American Express"></li>
+                                <li><img src="assets/images/payment/blik.svg" alt="BLIK"></li>
+                                <li><img src="assets/images/payment/payu.svg" alt="PayU"></li>
+                                <li><img src="assets/images/payment/wise.svg" alt="Wise"></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Empresa</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="about.html">Sobre Nosotros</a></li>
+                                <li><a href="blog.html">Noticias</a></li>
+                                <li><a href="contact-es.html">Contacto</a></li>
+                                <li><a href="affiliate.html">Programa de Afiliados</a></li>
+                                <li><a href="technology.html">Nuestra Tecnología</a></li>
+                                <li><a href="help/index-es.html">Base de Conocimientos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Características</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="domain-checker.html">Verificar Dominio</a></li>
+                                <li><a href="domain-transfer.html">Transfer Dominios</a></li>
+                                <li><a href="domain-registration.html">Rejestracja Dominios</a></li>
+                                <li><a href="data-center.html">Centros de Datos</a></li>
+                                <li><a href="whois.html">Whois</a></li>
+                                <li><a href="support.html">Soporte</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Hosting</h5>
+                        <div class="rts-footer__widget--menu">
+                            <ul>
+                                <li><a href="hosting_s.html">Hosting Web</a></li>
+                                <li><a href="wordpress-hosting_s.html">Hosting WordPress</a></li>
+                                <li><a href="vps-hosting_s.html">Hosting VPS</a></li>
+                                <li><a href="reseller-hosting.html">Hosting Reseller</a></li>
+                                <li><a href="dedicated-hosting.html">Servidor Dedicado</a></li>
+                                <li><a href="cloud-hosting.html">Hosting en la Nube</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Únete a Nuestro Boletín</h5>
+                        <p>Te enviaremos actualizaciones y ofertas.</p>
+                        <form action="#" class="newsletter mx-40">
+                            <input type="email" class="home-one" name="email" placeholder="Ingresa tu correo" required>
+                            <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
+                            <button type="submit" aria-label="Enviar"><i class="fa-regular fa-arrow-right"></i></button>
+                        </form>
+                        <div class="social__media">
+                            <h5>Redes Sociales</h5>
+                            <div class="social__media--list">
+                                <a href="https://www.facebook.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.linkedin.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rts__footer__copyright is__common">
+            <div class="container">
+                <div class="row">
+                    <div class="footer__copy__wrapper">
+                        <p>&copy; Copyright 2025. Todos los Derechos Reservados.</p>
+                        <div class="rts-footer__tos">
+                            <ul class="d-flex flex-wrap list-unstyled gap-4 m-0">
+                                <li><a href="legal/es/privacy-policy.html">Política de Privacidad</a></li>
+                                <li><a href="legal/es/terms-of-service.html">Términos de Servicio</a></li>
+                                <li><a href="legal/es/cookie-policy.html">Política de Cookies</a></li>
+                                <li><a href="legal/es/acceptable-use-policy.html">Política de Uso Aceptable</a></li>
+                                <li><a href="legal/es/refund-policy.html">Política de Reembolso</a></li>
+                                <li><a href="#" onclick="CookieConsent.openPreferences(); return false;">Configuración de Cookies</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER AREA END -->
+
+    <!-- THEME PRELOADER START -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <!-- THEME PRELOADER END -->
+
+    <!-- All Plugin -->
+    <script defer src="assets/js/plugins.min.js"></script>
+    <script defer src="assets/js/currency/app.js"></script>
+    <script defer src="assets/js/currency-switcher.js"></script>
+    <script defer src="assets/js/main.js"></script>
+</body>
+</html>

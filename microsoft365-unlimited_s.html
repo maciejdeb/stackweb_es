@@ -1,0 +1,1373 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Microsoft 365 Unlimited - Buzones ilimitados con aplicaciones Office, Teams, SharePoint. Planes desde €14.99/mes.">
+    <meta name="keywords" content="microsoft 365 unlimited, office 365 unlimited, email ilimitado, microsoft office, teams">
+    <link rel="canonical" href="https://stackweb.pl/microsoft365-unlimited.html">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Microsoft 365 Unlimited - StackWeb">
+    <meta property="og:description" content="Microsoft 365 Unlimited con buzones ilimitados y aplicaciones Office. Planes desde €14.99/mes">
+    <meta property="og:image" content="https://stackweb.pl/assets/images/logo/stackweb-logo.png">
+    <meta property="og:url" content="https://stackweb.pl/microsoft365-unlimited.html">
+    <meta property="og:type" content="website">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+    <title>Microsoft 365 Unlimited | StackWeb</title>
+    <link rel="preload stylesheet" href="assets/css/plugins.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/style.css?v=2025.27" as="style">
+    <!-- System fonts for faster loading -->
+    <style>
+        * {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif !important;
+        }
+        /* Preserve icon fonts - Font Awesome 5 & 6 */
+        .fa, .fas, .far, .fal, .fab, .fad, .fat, [class*="fa-"] {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands", "Font Awesome 5 Free", "Font Awesome 5 Pro", "Font Awesome 5 Brands", "FontAwesome" !important;
+        }
+    </style>
+    <style>
+        .pricing-hero {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        .pricing-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+        .pricing-hero__content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+        }
+        .pricing-hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        .pricing-hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        .pricing-toggle {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 8px;
+            display: inline-flex;
+            gap: 8px;
+            margin-top: 20px;
+        }
+        .pricing-toggle button {
+            padding: 12px 32px;
+            border: none;
+            background: transparent;
+            color: white;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+        .pricing-toggle button.active {
+            background: white;
+            color: #0774FF;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .pricing-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            align-items: stretch;
+        }
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            position: relative;
+            border: 2px solid transparent;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .pricing-card.popular {
+            border-color: #0774FF;
+        }
+        .pricing-card.popular::before {
+            content: 'MÁS POPULAR';
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            color: white;
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            z-index: 10;
+        }
+        .pricing-card__icon {
+            position: absolute;
+            top: -30px;
+            left: 20px;
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            z-index: 5;
+        }
+        .pricing-card__icon svg {
+            width: 60px;
+            height: 60px;
+        }
+        .pricing-card__header {
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 40px;
+        }
+        .pricing-card__name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        .pricing-card__description {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .pricing-card__price {
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+        .pricing-card__currency {
+            font-size: 24px;
+            font-weight: 600;
+            color: #0774FF;
+        }
+        .pricing-card__amount {
+            font-size: 48px;
+            font-weight: 800;
+            color: #1a1a1a;
+            line-height: 1;
+        }
+        .pricing-card__period {
+            font-size: 16px;
+            color: #666;
+        }
+        .pricing-card__original-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .pricing-card__cta {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 30px;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+        .pricing-card__cta--primary {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            color: white;
+        }
+        .pricing-card__cta--secondary {
+            background: #f0f0f0;
+            color: #1a1a1a;
+        }
+        .pricing-card__features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            flex-grow: 1;
+        }
+        .pricing-card__feature {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            color: #333;
+        }
+        .pricing-card__feature:last-child {
+            border-bottom: none;
+        }
+        .pricing-card__feature svg {
+            flex-shrink: 0;
+        }
+        .pricing-card__feature strong {
+            color: #0774FF;
+            font-weight: 700;
+        }
+        .feature-icon {
+            width: 20px;
+            height: 20px;
+            color: #4CAF50;
+        }
+        .comparison-section {
+            padding: 80px 0;
+            background: white;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 40px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        .comparison-table th {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-weight: 700;
+        }
+        .comparison-table td {
+            padding: 16px 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+        .comparison-table .feature-name {
+            font-weight: 600;
+            color: #333;
+        }
+        .comparison-table .feature-value {
+            color: #0774FF;
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .pricing-cards {
+                grid-template-columns: 1fr;
+            }
+            .pricing-hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER AREA -->
+    <header class="rts-header style-one header__default header--sticky">
+        <div class="rts-ht rts-ht__bg">
+            <div class="container">
+                <div class="row">
+                    <div class="rts-ht__wrapper">
+                        <div class="rts-ht__promo">
+                            <p><img class="icon" src="assets/images/icon/tag--group.svg" alt="">
+                                <strong>Promoción:</strong> 30% de descuento en primera compra + Hosting desde <strong class="promo-price">€2.80/mes</strong>
+                            </p>
+                        </div>
+                        <div class="rts-ht__links">
+                            <div class="live-chat-has-dropdown">
+                                <a href="#" class="live__chat"><img src="assets/images/icon/forum.svg" alt="" class="icon">Chat en vivo</a>
+                            </div>
+                            <div class="header-separator"></div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://webmail.polcloud.eu" class="login__link" target="_blank"><img src="assets/images/icon/email.svg" alt="" class="icon">Webmail</a>
+                            </div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://polcloud.eu/index.php?rp=/login" class="login__link login__link--primary"><img src="assets/images/icon/person.svg" alt="" class="icon">Iniciar sesión</a>
+                            </div>
+                            <div class="easy-language-switcher switcher-list-content">
+                                <form action="#" id="easy_language_switcher_form" class="easy_language_switcher_form">
+                                    <button type="button" class="easy-language-switcher-toggle">
+                                        <img src="assets/images/flags/es.svg" alt="Español" class="flag-icon-inline">
+                                        <span class="language-code">ES</span>
+                                        <span class="dropdown-icon"></span>
+                                    </button>
+                                    <ul class="easy-language-switcher-select list has-flag">
+                                        <li data-language="pl" class="language-option active">
+                                            <img src="assets/images/flags/es.svg" alt="Polish" class="flag-icon">
+                                            <span>Polski</span>
+                                        </li>
+                                        <li data-language="en" class="language-option">
+                                            <img src="assets/images/flags/gb.svg" alt="English" class="flag-icon">
+                                            <span>English</span>
+                                        </li>
+                                        <li data-language="de" class="language-option">
+                                            <img src="assets/images/flags/de.svg" alt="German" class="flag-icon">
+                                            <span>Deutsch</span>
+                                        </li>
+                                        <li data-language="es" class="language-option">
+                                            <img src="assets/images/flags/es.svg" alt="Spanish" class="flag-icon">
+                                            <span>Español</span>
+                                        </li>
+                                    </ul>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="rts-header__wrapper">
+                    <div class="rts-header__logo">
+                        <a href="index-es.html" class="site-logo">
+                            <img class="logo-white" src="assets/images/logo/stackweb-logo.png" alt="StackWeb">
+                            <img class="logo-dark" src="assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                    </div>
+                    <nav class="rts-header__menu" id="mobile-menu">
+                        <div class="hostie-menu">
+                            <ul class="list-unstyled hostie-desktop-menu">
+                                <li class="menu-item hostie-has-dropdown mega-menu">
+                                    <a href="#" class="hostie-dropdown-main-element">Hosting</a>
+                                    <div class="rts-mega-menu">
+                                        <div class="wrapper">
+                                            <div class="row g-0">
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li>
+                                                            <a href="hosting_s.html">
+                                                                <img src="assets/images/mega-menu/shared-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Hosting de Sitios Web</p>
+                                                                    <span>Hosting rápido y confiable</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="wordpress-hosting_s.html">
+                                                                <img src="assets/images/mega-menu/wordpress-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Hosting WordPress</p>
+                                                                    <span>Optimizado para WordPress</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="vps-hosting.html">
+                                                                <img src="assets/images/mega-menu/vps-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Hosting VPS</p>
+                                                                    <span>Control total y potencia</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li>
+                                                            <a href="reseller-hosting.html">
+                                                                <img src="assets/images/mega-menu/reseller-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Hosting Reseller</p>
+                                                                    <span>Vende hosting bajo tu marca</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="dedicated-hosting.html">
+                                                                <img src="assets/images/mega-menu/dedicated-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Servidor Dedicado</p>
+                                                                    <span>100% recursos solo para ti</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="cloud-hosting.html">
+                                                                <img src="assets/images/mega-menu/cloud-hosting-icon.svg"
+                                                                    alt="icon">
+                                                                <div class="info">
+                                                                    <p>Hosting en la Nube</p>
+                                                                    <span>Flexibilidad y alta disponibilidad</span>
+                                                                </div>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Email</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="email-hosting_s.html">Hosting de Correo Estándar</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-business_s.html">Microsoft 365 Business</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-unlimited_s.html">Microsoft 365 Unlimited</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Dominios</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="domain-checker.html">Verificar
+                                                Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link"
+                                                href="domain-registration.html">Registrar Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="domain-transfer.html">Transferir
+                                                Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="whois.html">Whois</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Certificados SSL</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html">Resumen SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#letsencrypt">Let's Encrypt (Gratis)</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#positivessl">Comodo PositiveSSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#ovssl">Comodo OV SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#evssl">Comodo EV SSL</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Soporte</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="help/index-es.html">Centro de Ayuda</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="support.html">Contactar Soporte</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="data-center.html">Centros de Datos</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="contact.html" class="hostie-dropdown-main-element">Contacto</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="rts-header__right">
+                        <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRICING HERO -->
+    <section class="pricing-hero">
+        <div class="container">
+            <div class="pricing-hero__content">
+                <h1>Microsoft 365 Unlimited</h1>
+                <p>Buzones ilimitados con suite completa de Office, Teams, SharePoint y funciones de seguridad avanzadas.</p>
+                <div class="pricing-toggle">
+                    <button class="toggle-monthly active" onclick="togglePricing('monthly')">Mensual</button>
+                    <button class="toggle-annual" onclick="togglePricing('annual')">Anual <span style="background: #4CAF50; padding: 2px 8px; border-radius: 12px; font-size: 11px; margin-left: 5px;">-20%</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-cards">
+                <!-- STARTER PACKAGE -->
+                <div class="pricing-card">
+                    <div class="pricing-card__icon">
+                        <!-- 3D Isometric Single Small Server -->
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <defs>
+                                <linearGradient id="starterBlue_es" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="starterLight_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4A9FFF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0774FF;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="starterDark_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#033AA7;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#022870;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="shadow1_es">
+                                    <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+                                </filter>
+                            </defs>
+                            <!-- Shadow base -->
+                            <ellipse cx="30" cy="48" rx="14" ry="2.5" fill="rgba(0,0,0,0.2)"/>
+                            <!-- Single server unit - front face -->
+                            <path d="M 20 30 L 40 30 L 40 42 L 20 42 Z" fill="url(#starterBlue_es)" filter="url(#shadow1_es)"/>
+                            <!-- Server - top face (isometric) -->
+                            <path d="M 20 30 L 28 24 L 48 24 L 40 30 Z" fill="url(#starterLight_es)"/>
+                            <!-- Server - right face (isometric) -->
+                            <path d="M 40 30 L 48 24 L 48 36 L 40 42 Z" fill="url(#starterDark_es)"/>
+                            <!-- Front panel slot -->
+                            <rect x="22" y="33" width="16" height="6" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <!-- Status lights (just 2) -->
+                            <circle cx="24" cy="36" r="1" fill="#4CAF50"/>
+                            <circle cx="27" cy="36" r="1" fill="#4CAF50"/>
+                            <!-- Simple data indicator -->
+                            <rect x="31" y="34" width="5" height="1" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="31" y="36.5" width="5" height="1" rx="0.5" fill="rgba(255,255,255,0.2)"/>
+                            <!-- Ventilation on right -->
+                            <line x1="42" y1="32" x2="46" y2="28" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="34" x2="46" y2="30" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="36" x2="46" y2="32" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="38" x2="46" y2="34" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                        </svg>
+                    </div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Inicial</h3>
+                        <p class="pricing-card__description">Perfecto para blogs personales y portafolios</p>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">€</span>
+                            <span class="pricing-card__amount monthly-price">15</span>
+                            <span class="pricing-card__amount annual-price" style="display:none;">12</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <div class="pricing-card__original-price annual-original" style="display:none;">Regular: €3.50/mes</div>
+                    </div>
+                    <a href="#" class="pricing-card__cta pricing-card__cta--secondary">Ordenar ahora</a>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>5 GB</strong> NVMe SSD</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>1</strong> sitio web</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>2</strong> bases de datos MySQL</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>10</strong> cuentas de correo</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>50 GB</strong> transfer/mes</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>SSL Gratis</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>LiteSpeed + HTTP/3</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Backup (7 días)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- BUSINESS PACKAGE (POPULAR) -->
+                <div class="pricing-card popular">
+                    <div class="pricing-card__icon">
+                        <!-- 3D Isometric Server Stack -->
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <defs>
+                                <linearGradient id="businessBlue_es" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="businessLight_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4A9FFF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0774FF;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="businessDark_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#033AA7;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#022870;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="shadow2_es">
+                                    <feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity="0.4"/>
+                                </filter>
+                            </defs>
+                            <!-- Shadow -->
+                            <ellipse cx="30" cy="52" rx="22" ry="4" fill="rgba(0,0,0,0.2)"/>
+                            
+                            <!-- Bottom Server -->
+                            <path d="M 18 38 L 38 38 L 38 46 L 18 46 Z" fill="url(#businessBlue_es)" filter="url(#shadow2_es)"/>
+                            <path d="M 18 38 L 28 32 L 48 32 L 38 38 Z" fill="url(#businessLight_es)"/>
+                            <path d="M 38 38 L 48 32 L 48 40 L 38 46 Z" fill="url(#businessDark_es)"/>
+                            <rect x="20" y="40" width="16" height="2" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <circle cx="21" cy="41" r="0.8" fill="#4CAF50"/>
+                            <circle cx="23.5" cy="41" r="0.8" fill="#4CAF50"/>
+                            
+                            <!-- Middle Server -->
+                            <path d="M 18 30 L 38 30 L 38 38 L 18 38 Z" fill="url(#businessBlue_es)"/>
+                            <path d="M 18 30 L 28 24 L 48 24 L 38 30 Z" fill="url(#businessLight_es)"/>
+                            <path d="M 38 30 L 48 24 L 48 32 L 38 38 Z" fill="url(#businessDark_es)"/>
+                            <rect x="20" y="32" width="16" height="2" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <circle cx="21" cy="33" r="0.8" fill="#4CAF50"/>
+                            <circle cx="23.5" cy="33" r="0.8" fill="#2196F3"/>
+                            
+                            <!-- Top Server -->
+                            <path d="M 18 22 L 38 22 L 38 30 L 18 30 Z" fill="url(#businessBlue_es)"/>
+                            <path d="M 18 22 L 28 16 L 48 16 L 38 22 Z" fill="url(#businessLight_es)"/>
+                            <path d="M 38 22 L 48 16 L 48 24 L 38 30 Z" fill="url(#businessDark_es)"/>
+                            <rect x="20" y="24" width="16" height="2" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <circle cx="21" cy="25" r="0.8" fill="#4CAF50"/>
+                            <circle cx="23.5" cy="25" r="0.8" fill="#4CAF50"/>
+                            
+                            <!-- Connection lines between servers -->
+                            <line x1="36" y1="30" x2="36" y2="38" stroke="#FFC107" stroke-width="1" opacity="0.6"/>
+                            <line x1="36" y1="22" x2="36" y2="30" stroke="#FFC107" stroke-width="1" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Negocios</h3>
+                        <p class="pricing-card__description">Para pequeñas empresas y sitios profesionales</p>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">€</span>
+                            <span class="pricing-card__amount monthly-price">29</span>
+                            <span class="pricing-card__amount annual-price" style="display:none;">24</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <div class="pricing-card__original-price annual-original" style="display:none;">Regular: €6.80/mes</div>
+                    </div>
+                    <a href="#" class="pricing-card__cta pricing-card__cta--primary">Ordenar ahora</a>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>15 GB</strong> NVMe SSD</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>5</strong> sitios web</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>10</strong> bases de datos MySQL</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>50</strong> cuentas de correo</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>200 GB</strong> transfer/mes</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>SSL Gratis</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>LiteSpeed + HTTP/3</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Backup (14 días)</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>WordPress Staging</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Soporte prioritario</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- PROFESSIONAL PACKAGE -->
+                <div class="pricing-card">
+                    <div class="pricing-card__icon">
+                        <!-- 3D Isometric Server Rack -->
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <defs>
+                                <linearGradient id="proBlue_es" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="proLight_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4A9FFF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0774FF;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="proDark_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#033AA7;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#022870;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="shadow3_es">
+                                    <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.5"/>
+                                </filter>
+                            </defs>
+                            <!-- Shadow -->
+                            <ellipse cx="30" cy="54" rx="24" ry="4" fill="rgba(0,0,0,0.25)"/>
+                            
+                            <!-- Rack Frame - Front -->
+                            <path d="M 16 14 L 40 14 L 40 50 L 16 50 Z" fill="url(#proBlue_es)" filter="url(#shadow3_es)"/>
+                            <!-- Rack Frame - Top -->
+                            <path d="M 16 14 L 26 8 L 50 8 L 40 14 Z" fill="url(#proLight_es)"/>
+                            <!-- Rack Frame - Right -->
+                            <path d="M 40 14 L 50 8 L 50 44 L 40 50 Z" fill="url(#proDark_es)"/>
+                            
+                            <!-- Server Units (5 units) -->
+                            <rect x="18" y="17" width="20" height="5" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="18" y="24" width="20" height="5" rx="0.5" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="18" y="31" width="20" height="5" rx="0.5" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="18" y="38" width="20" height="5" rx="0.5" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="18" y="45" width="20" height="3" rx="0.5" fill="rgba(255,255,255,0.1)"/>
+                            
+                            <!-- Status LEDs -->
+                            <circle cx="20" cy="19.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="22.5" cy="19.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="25" cy="19.5" r="0.8" fill="#4CAF50"/>
+                            
+                            <circle cx="20" cy="26.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="22.5" cy="26.5" r="0.8" fill="#2196F3"/>
+                            <circle cx="25" cy="26.5" r="0.8" fill="#4CAF50"/>
+                            
+                            <circle cx="20" cy="33.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="22.5" cy="33.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="25" cy="33.5" r="0.8" fill="#FFC107"/>
+                            
+                            <circle cx="20" cy="40.5" r="0.8" fill="#2196F3"/>
+                            <circle cx="22.5" cy="40.5" r="0.8" fill="#4CAF50"/>
+                            <circle cx="25" cy="40.5" r="0.8" fill="#4CAF50"/>
+                            
+                            <!-- Ventilation on right side -->
+                            <line x1="42" y1="18" x2="48" y2="14" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="20" x2="48" y2="16" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="22" x2="48" y2="18" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="26" x2="48" y2="22" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="28" x2="48" y2="24" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="42" y1="30" x2="48" y2="26" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            
+                            <!-- Data flow indicators -->
+                            <path d="M 30 19 L 32 19 L 31 20 L 32 21 L 30 21" stroke="#4CAF50" stroke-width="0.5" fill="none"/>
+                            <path d="M 30 26 L 32 26 L 31 27 L 32 28 L 30 28" stroke="#2196F3" stroke-width="0.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Profesional</h3>
+                        <p class="pricing-card__description">Para agencias y empresas en crecimiento</p>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">€</span>
+                            <span class="pricing-card__amount monthly-price">49</span>
+                            <span class="pricing-card__amount annual-price" style="display:none;">39</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <div class="pricing-card__original-price annual-original" style="display:none;">Regular: €11.50/mes</div>
+                    </div>
+                    <a href="#" class="pricing-card__cta pricing-card__cta--secondary">Ordenar ahora</a>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>40 GB</strong> NVMe SSD</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>15</strong> sitios web</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>25</strong> bases de datos MySQL</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>Ilimitadas</strong> cuentas de correo</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>500 GB</strong> transfer/mes</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>SSL Gratis</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>LiteSpeed + HTTP/3</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Backup (30 días)</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>WordPress Staging</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Git + WP-CLI</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Soporte 2h</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ENTERPRISE PACKAGE -->
+                <div class="pricing-card">
+                    <div class="pricing-card__icon">
+                        <!-- 3D Isometric Multiple Server Cabinets -->
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <defs>
+                                <linearGradient id="entBlue_es" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="entLight_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4A9FFF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0774FF;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="entDark_es" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#033AA7;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#022870;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="shadow4_es">
+                                    <feDropShadow dx="0" dy="5" stdDeviation="5" flood-opacity="0.6"/>
+                                </filter>
+                            </defs>
+                            <!-- Shadow -->
+                            <ellipse cx="30" cy="55" rx="28" ry="4" fill="rgba(0,0,0,0.35)"/>
+                            
+                            <!-- LEFT CABINET -->
+                            <!-- Front -->
+                            <path d="M 8 16 L 22 16 L 22 52 L 8 52 Z" fill="url(#entBlue_es)" filter="url(#shadow4_es)"/>
+                            <!-- Top -->
+                            <path d="M 8 16 L 15 10 L 29 10 L 22 16 Z" fill="url(#entLight_es)"/>
+                            <!-- Right -->
+                            <path d="M 22 16 L 29 10 L 29 46 L 22 52 Z" fill="url(#entDark_es)"/>
+                            <!-- Server units -->
+                            <rect x="10" y="20" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="10" y="25" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="10" y="30" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="10" y="35" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="10" y="40" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="10" y="45" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.1)"/>
+                            <!-- LEDs -->
+                            <circle cx="11.5" cy="21.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="13.5" cy="21.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="11.5" cy="26.5" r="0.6" fill="#2196F3"/>
+                            <circle cx="13.5" cy="26.5" r="0.6" fill="#4CAF50"/>
+                            
+                            <!-- MIDDLE CABINET (taller) -->
+                            <!-- Front -->
+                            <path d="M 24 12 L 38 12 L 38 52 L 24 52 Z" fill="url(#entBlue_es)" filter="url(#shadow4_es)"/>
+                            <!-- Top -->
+                            <path d="M 24 12 L 31 6 L 45 6 L 38 12 Z" fill="url(#entLight_es)"/>
+                            <!-- Right -->
+                            <path d="M 38 12 L 45 6 L 45 46 L 38 52 Z" fill="url(#entDark_es)"/>
+                            <!-- Server units -->
+                            <rect x="26" y="16" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.18)"/>
+                            <rect x="26" y="21" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="26" y="26" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.18)"/>
+                            <rect x="26" y="31" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="26" y="36" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.18)"/>
+                            <rect x="26" y="41" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="26" y="46" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.12)"/>
+                            <!-- LEDs -->
+                            <circle cx="27.5" cy="17.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="29.5" cy="17.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="31.5" cy="17.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="27.5" cy="22.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="29.5" cy="22.5" r="0.6" fill="#2196F3"/>
+                            <circle cx="31.5" cy="22.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="27.5" cy="27.5" r="0.6" fill="#FFC107"/>
+                            <circle cx="29.5" cy="27.5" r="0.6" fill="#4CAF50"/>
+                            
+                            <!-- RIGHT CABINET -->
+                            <!-- Front -->
+                            <path d="M 40 18 L 54 18 L 54 52 L 40 52 Z" fill="url(#entBlue_es)" filter="url(#shadow4_es)"/>
+                            <!-- Top -->
+                            <path d="M 40 18 L 47 12 L 61 12 L 54 18 Z" fill="url(#entLight_es)"/>
+                            <!-- Right -->
+                            <path d="M 54 18 L 61 12 L 61 46 L 54 52 Z" fill="url(#entDark_es)"/>
+                            <!-- Server units -->
+                            <rect x="42" y="22" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="42" y="27" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="42" y="32" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="42" y="37" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.12)"/>
+                            <rect x="42" y="42" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.15)"/>
+                            <rect x="42" y="47" width="10" height="3" rx="0.3" fill="rgba(255,255,255,0.1)"/>
+                            <!-- LEDs -->
+                            <circle cx="43.5" cy="23.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="45.5" cy="23.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="43.5" cy="28.5" r="0.6" fill="#4CAF50"/>
+                            <circle cx="45.5" cy="28.5" r="0.6" fill="#2196F3"/>
+                            
+                            <!-- Network connections between cabinets -->
+                            <line x1="22" y1="30" x2="24" y2="30" stroke="#FFC107" stroke-width="1" opacity="0.7"/>
+                            <line x1="38" y1="32" x2="40" y2="32" stroke="#FFC107" stroke-width="1" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">Empresarial</h3>
+                        <p class="pricing-card__description">Para grandes empresas y alto tráfico</p>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">€</span>
+                            <span class="pricing-card__amount monthly-price">89</span>
+                            <span class="pricing-card__amount annual-price" style="display:none;">69</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <div class="pricing-card__original-price annual-original" style="display:none;">Regular: €20.80/mes</div>
+                    </div>
+                    <a href="#" class="pricing-card__cta pricing-card__cta--secondary">Ordenar ahora</a>
+                    <ul class="pricing-card__features">
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>100 GB</strong> NVMe SSD</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>50</strong> sitios web</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>50</strong> bases de datos MySQL</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>Ilimitadas</strong> cuentas de correo</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>1000 GB</strong> transfer/mes</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>SSL Gratis</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>LiteSpeed + HTTP/3</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Backup (60 días)</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>WordPress Staging</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Git + WP-CLI + SSH</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>IP Dedicada (+€4.70)</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Soporte 1h</span>
+                        </li>
+                        <li class="pricing-card__feature">
+                            <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Migración gratuita</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="comparison-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2 style="font-size: 36px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Comparación detallada de paquetes</h2>
+                <p style="font-size: 18px; color: #666;">Ve todas las características y elige el mejor plan para ti</p>
+            </div>
+            <div style="overflow-x: auto;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Característica</th>
+                            <th style="text-align: center;">Inicial</th>
+                            <th style="text-align: center;">Negocios</th>
+                            <th style="text-align: center;">Profesional</th>
+                            <th style="text-align: center;">Empresarial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="feature-name">Espacio de almacenamiento (NVMe SSD)</td>
+                            <td style="text-align: center;" class="feature-value">5 GB</td>
+                            <td style="text-align: center;" class="feature-value">15 GB</td>
+                            <td style="text-align: center;" class="feature-value">40 GB</td>
+                            <td style="text-align: center;" class="feature-value">100 GB</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Ancho de banda mensual</td>
+                            <td style="text-align: center;" class="feature-value">50 GB</td>
+                            <td style="text-align: center;" class="feature-value">200 GB</td>
+                            <td style="text-align: center;" class="feature-value">500 GB</td>
+                            <td style="text-align: center;" class="feature-value">1000 GB</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Liczba sitios web</td>
+                            <td style="text-align: center;" class="feature-value">1</td>
+                            <td style="text-align: center;" class="feature-value">5</td>
+                            <td style="text-align: center;" class="feature-value">15</td>
+                            <td style="text-align: center;" class="feature-value">50</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Dominios adicionales</td>
+                            <td style="text-align: center;" class="feature-value">0</td>
+                            <td style="text-align: center;" class="feature-value">4</td>
+                            <td style="text-align: center;" class="feature-value">14</td>
+                            <td style="text-align: center;" class="feature-value">49</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Subdominios</td>
+                            <td style="text-align: center;" class="feature-value">5</td>
+                            <td style="text-align: center;" class="feature-value">25</td>
+                            <td style="text-align: center;" class="feature-value">100</td>
+                            <td style="text-align: center;" class="feature-value">500</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Bases de datos MySQL</td>
+                            <td style="text-align: center;" class="feature-value">2</td>
+                            <td style="text-align: center;" class="feature-value">10</td>
+                            <td style="text-align: center;" class="feature-value">25</td>
+                            <td style="text-align: center;" class="feature-value">50</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">cuentas de correo</td>
+                            <td style="text-align: center;" class="feature-value">10</td>
+                            <td style="text-align: center;" class="feature-value">50</td>
+                            <td style="text-align: center;" class="feature-value">Ilimitadas</td>
+                            <td style="text-align: center;" class="feature-value">Ilimitadas</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Cuentas FTP</td>
+                            <td style="text-align: center;" class="feature-value">2</td>
+                            <td style="text-align: center;" class="feature-value">10</td>
+                            <td style="text-align: center;" class="feature-value">25</td>
+                            <td style="text-align: center;" class="feature-value">50</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">SSL Gratis</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">LiteSpeed + HTTP/3</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Backup (retencja)</td>
+                            <td style="text-align: center;" class="feature-value">7 días</td>
+                            <td style="text-align: center;" class="feature-value">14 días</td>
+                            <td style="text-align: center;" class="feature-value">30 días</td>
+                            <td style="text-align: center;" class="feature-value">60 días</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">WordPress Toolkit</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">WordPress Staging</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Git Integration</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">WP-CLI</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">SSH Access</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">IP Dedicada</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">+€4.70/mes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Migración gratuita</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">-</td>
+                            <td style="text-align: center;" class="feature-value">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Tiempo de respuesta del soporte</td>
+                            <td style="text-align: center;" class="feature-value">24h</td>
+                            <td style="text-align: center;" class="feature-value">12h</td>
+                            <td style="text-align: center;" class="feature-value">2h</td>
+                            <td style="text-align: center;" class="feature-value">1h</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section style="padding: 80px 0; background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);">
+        <div class="container">
+            <div style="text-align: center; color: white; margin-bottom: 60px;">
+                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 15px;">Por qué StackWeb?</h2>
+                <p style="font-size: 18px; opacity: 0.95;">Tecnología que nos distingue de la competencia</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">⚡</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">NVMe SSD</h3>
+                    <p style="opacity: 0.9;">Hasta 6x más rápido que los SSD estándar</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🚀</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">LiteSpeed</h3>
+                    <p style="opacity: 0.9;">El servidor web más rápido del mercado</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🔒</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">SSL Gratis</h3>
+                    <p style="opacity: 0.9;">Seguridad para tu sitio web</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">💾</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Backups Diarios</h3>
+                    <p style="opacity: 0.9;">Tus datos siempre seguros</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">🎯</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">99.9% Uptime</h3>
+                    <p style="opacity: 0.9;">Garantía de disponibilidad</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 30px; border-radius: 15px; text-align: center; color: white;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">💬</div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Soporte 24/7</h3>
+                    <p style="opacity: 0.9;">Siempre listos para ayudar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section style="padding: 80px 0; background: white;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 36px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Preguntas frecuentes</h2>
+                <p style="font-size: 18px; color: #666;">Respuestas a las preguntas más comunes sobre Hosting</p>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Puedo cambiar mi plan más tarde?</h3>
+                    <p style="color: #666; line-height: 1.6;">Sí, puedes actualizar o reducir en cualquier momento. La diferencia de precio se prorrateará.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Ofrecen migración desde otro host?</h3>
+                    <p style="color: #666; line-height: 1.6;">Sí, la migración es gratuita con el paquete Enterprise. Para otros paquetes, ofrecemos asistencia de migración por una tarifa adicional.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">¿Cuánto tiempo tarda la activación del Hosting?</h3>
+                    <p style="color: #666; line-height: 1.6;">El Hosting se activa automáticamente dentro de 5 minutos después de la confirmación del pago.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Puedo cancelar en cualquier momento?</h3>
+                    <p style="color: #666; line-height: 1.6;">Sí, ofrecemos una garantía de devolución de dinero de 30 días. Puedes cancelar en cualquier momento.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 12px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Qué métodos de pago aceptan?</h3>
+                    <p style="color: #666; line-height: 1.6;">Aceptamos pagos con tarjeta, transferencias bancarias y PayPal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section style="padding: 80px 0; background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%); text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 42px; font-weight: 700; color: white; margin-bottom: 20px;">¿Listo para el Hosting más rápido?</h2>
+            <p style="font-size: 20px; color: white; opacity: 0.95; margin-bottom: 40px;">Comienza tu viaje de hosting con nosotros hoy</p>
+            <a href="contact.html?package=business" style="display: inline-block; background: white; color: #0774FF; padding: 18px 40px; border-radius: 50px; font-size: 18px; font-weight: 700; text-decoration: none; transition: all 0.3s; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">Comenzar ahora
+            </a>
+            <p style="color: white; margin-top: 20px; opacity: 0.9;">✓ Garantía de devolución de 30 días &nbsp;&nbsp; ✓ Activación en 5 minutos</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="background: #1a1a1a; color: white; padding: 60px 0 30px; text-align: center;">
+        <div class="container">
+            <div style="margin-bottom: 30px;">
+                <img src="assets/images/logo/stackweb-logo.png" alt="StackWeb" style="height: 40px; margin-bottom: 20px;">
+                <p style="color: #999; max-width: 600px; margin: 0 auto;">Hosting web profesional con la última tecnología NVMe y LiteSpeed.</p>
+            </div>
+            <div style="border-top: 1px solid #333; padding-top: 30px; color: #999;">
+                <p>&copy; 2025 StackWeb. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function togglePricing(period) {
+            const monthlyPrices = document.querySelectorAll('.monthly-price');
+            const annualPrices = document.querySelectorAll('.annual-price');
+            const annualOriginals = document.querySelectorAll('.annual-original');
+            const monthlyBtn = document.querySelector('.toggle-monthly');
+            const annualBtn = document.querySelector('.toggle-annual');
+
+            if (period === 'monthly') {
+                monthlyPrices.forEach(el => el.style.display = 'inline');
+                annualPrices.forEach(el => el.style.display = 'none');
+                annualOriginals.forEach(el => el.style.display = 'none');
+                monthlyBtn.classList.add('active');
+                annualBtn.classList.remove('active');
+            } else {
+                monthlyPrices.forEach(el => el.style.display = 'none');
+                annualPrices.forEach(el => el.style.display = 'inline');
+                annualOriginals.forEach(el => el.style.display = 'block');
+                monthlyBtn.classList.remove('active');
+                annualBtn.classList.add('active');
+            }
+        }
+    </script>
+
+    <script src="assets/js/plugins.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Hosting VPS de StackWeb - Servidores privados virtuales potentes con NVMe SSD, recursos dedicados y control total. Desde 4,99 €/mes.">
+    <meta name="keywords" content="hosting vps, servidor privado virtual, vps cloud, vps linux, vps windows, vps nvme">
+    <link rel="canonical" href="https://stackweb.pl/vps-hosting_s.html">
+    <meta name="robots" content="index, follow">
+    <title>Hosting VPS - Servidores Privados Virtuales | StackWeb</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+    <link rel="preload stylesheet" href="assets/css/plugins.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="assets/css/style.css?v=2025.27" as="style">
+    <style>
+        * {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif !important;
+        }
+        .fa, .fas, .far, .fal, .fab, .fad, .fat, [class*="fa-"] {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands", "Font Awesome 5 Free", "Font Awesome 5 Pro", "Font Awesome 5 Brands", "FontAwesome" !important;
+        }
+        .vps-hero {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            padding: 180px 0 100px;
+            text-align: center;
+            color: white;
+        }
+        .vps-hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .vps-hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        .vps-hero .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .vps-hero .hero-features span {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+        }
+        .vps-packages {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .section-title p {
+            font-size: 18px;
+            color: #666;
+        }
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .package-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        .package-card.popular {
+            border: 3px solid #0774FF;
+            transform: scale(1.05);
+        }
+        .package-card.popular::before {
+            content: "MOST POPULAR";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0774FF;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .package-card.popular:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+        .package-name {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        .package-subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .package-price {
+            font-size: 42px;
+            font-weight: 700;
+            color: #0774FF;
+            margin-bottom: 5px;
+        }
+        .package-price span {
+            font-size: 18px;
+            color: #666;
+        }
+        .price-note {
+            font-size: 13px;
+            color: #999;
+            margin-bottom: 25px;
+        }
+        .package-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 30px 0;
+            flex-grow: 1;
+        }
+        .package-features li {
+            padding: 10px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 15px;
+        }
+        .package-features i {
+            color: #0774FF;
+            font-size: 16px;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+        .package-features strong {
+            color: #1a1a1a;
+        }
+        .package-btn {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+        .package-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(7, 116, 255, 0.3);
+            color: white;
+        }
+        .vps-features {
+            padding: 80px 0;
+            background: white;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        .feature-icon i {
+            font-size: 32px;
+            color: white;
+        }
+        .feature-item h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .feature-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .vps-specs {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .spec-item {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .spec-item i {
+            font-size: 36px;
+            color: #0774FF;
+            margin-bottom: 15px;
+        }
+        .spec-item h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .spec-item p {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER AREA -->
+    <header class="rts-header style-one header__default header--sticky">
+        <div class="rts-ht rts-ht__bg">
+            <div class="container">
+                <div class="row">
+                    <div class="rts-ht__wrapper">
+                        <div class="rts-ht__promo">
+                            <p><img class="icon" src="assets/images/icon/tag--group.svg" alt="">
+                                <strong>Promo:</strong> 30% de descuento en tu primera compra + hosting desde <strong class="promo-price">2,99 €/mes.</strong>
+                            </p>
+                        </div>
+                        <div class="rts-ht__links">
+                            <div class="live-chat-has-dropdown">
+                                <a href="#" class="live__chat"><img src="assets/images/icon/forum.svg" alt="" class="icon">Chat en vivo</a>
+                            </div>
+                            <div class="header-separator"></div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://webmail.polcloud.eu" class="login__link" target="_blank"><img src="assets/images/icon/email.svg" alt="" class="icon">Webmail</a>
+                            </div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://polcloud.eu/index.php?rp=/login" class="login__link login__link--primary"><img src="assets/images/icon/person.svg" alt="" class="icon">Iniciar sesión</a>
+                            </div>
+                            <div class="easy-language-switcher switcher-list-content">
+                                <form action="#" id="easy_language_switcher_form" class="easy_language_switcher_form">
+                                    <button type="button" class="easy-language-switcher-toggle">
+                                        <img src="assets/images/flags/es.svg" alt="Español" class="flag-icon-inline">
+                                        <span class="language-code">ES</span>
+                                        <span class="dropdown-icon"></span>
+                                    </button>
+                                    <ul class="easy-language-switcher-select list has-flag">
+                                        <li data-language="pl" class="language-option">
+                                            <img src="assets/images/flags/pl.svg" alt="Polish" class="flag-icon">
+                                            <span>Polski</span>
+                                        </li>
+                                        <li data-language="en" class="language-option">
+                                            <img src="assets/images/flags/gb.svg" alt="English" class="flag-icon">
+                                            <span>English</span>
+                                        </li>
+                                        <li data-language="de" class="language-option">
+                                            <img src="assets/images/flags/de.svg" alt="German" class="flag-icon">
+                                            <span>Deutsch</span>
+                                        </li>
+                                        <li data-language="es" class="language-option active">
+                                            <img src="assets/images/flags/es.svg" alt="Spanish" class="flag-icon">
+                                            <span>Español</span>
+                                        </li>
+                                    </ul>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="rts-header__wrapper">
+                    <div class="rts-header__logo">
+                        <a href="index-es.html" class="site-logo">
+                            <img class="logo-white" src="assets/images/logo/stackweb-logo.png" alt="StackWeb">
+                            <img class="logo-dark" src="assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                    </div>
+                    <nav class="rts-header__menu" id="mobile-menu">
+                        <div class="hostie-menu">
+                            <ul class="list-unstyled hostie-desktop-menu">
+                                <li class="menu-item hostie-has-dropdown mega-menu">
+                                    <a href="#" class="hostie-dropdown-main-element">Hosting</a>
+                                    <div class="rts-mega-menu">
+                                        <div class="wrapper">
+                                            <div class="row g-0">
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="hosting_s.html"><img src="assets/images/mega-menu/shared-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting Web</p><span>Hosting rápido y confiable</span></div></a></li>
+                                                        <li><a href="wordpress-hosting_s.html"><img src="assets/images/mega-menu/wordpress-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting WordPress</p><span>Optimizado para WordPress</span></div></a></li>
+                                                        <li><a href="vps-hosting_s.html"><img src="assets/images/mega-menu/vps-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting VPS</p><span>Control completo y potencia</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="reseller-hosting_s.html"><img src="assets/images/mega-menu/reseller-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting Reseller</p><span>Vende hosting bajo tu propia marca</span></div></a></li>
+                                                        <li><a href="dedicated-hosting_s.html"><img src="assets/images/mega-menu/dedicated-hosting-icon.svg" alt="icon"><div class="info"><p>Servidor Dedicado</p><span>100% recursos solo para ti</span></div></a></li>
+                                                        <li><a href="cloud-hosting_s.html"><img src="assets/images/mega-menu/cloud-hosting-icon.svg" alt="icon"><div class="info"><p>Hosting en la Nube</p><span>Escalabilidad y alta disponibilidad</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Email</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="email-hosting_s.html">Hosting de Correo Estándar</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-business_s.html">Microsoft 365 Business</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="microsoft365-unlimited_s.html">Microsoft 365 Unlimited</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Dominios</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="domain-checker_s.html">Verificar Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="domain-registration_s.html">Registrar Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="domain-transfer_s.html">Transferir Dominio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="whois_s.html">Whois</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Certificados SSL</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html">Resumen SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#letsencrypt">Let's Encrypt (Gratis)</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#positivessl">Comodo PositiveSSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#ovssl">Comodo OV SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ssl-certificates_s.html#evssl">Comodo EV SSL</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Soporte</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="help/index-es.html">Centro de Ayuda</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="contact-es.html">Contacto</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="faq_s.html">FAQ</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="data-center_s.html">Centros de Datos</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="rts-header__right">
+                        <div class="easy-currency-switcher switcher-list-content">
+                            <form action="#" id="easy_currency_switcher_form" class="easy_currency_switcher_form">
+                                <button type="button" class="easy-currency-switcher-toggle"><span class="currency-code"></span> <span class="dropdown-icon"></span></button>
+                                <ul class="easy-currency-switcher-select list has-flag"></ul>
+                            </form>
+                        </div>
+                        <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER AREA END -->
+
+    <section class="vps-hero">
+        <div class="container">
+            <h1>Hosting VPS</h1>
+            <p>Servidores Privados Virtuales potentes con recursos dedicados, acceso root completo y rendimiento empresarial. Perfecto para desarrolladores, agencias y empresas en crecimiento.</p>
+            <div class="hero-features">
+                <span><i class="fa-solid fa-check-circle"></i> Almacenamiento NVMe SSD</span>
+                <span><i class="fa-solid fa-check-circle"></i> Tráfico Ilimitado</span>
+                <span><i class="fa-solid fa-check-circle"></i> 99,9% SLA de Tiempo de Actividad</span>
+                <span><i class="fa-solid fa-check-circle"></i> Configuración Instantánea</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-packages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Elige Tu Plan VPS</h2>
+                <p>Todos los planes incluyen acceso root completo, elección de sistema operativo y soporte 24/7</p>
+            </div>
+            
+            <div class="packages-grid">
+                <!-- VPS Starter -->
+                <div class="package-card">
+                    <div class="package-name">VPS Starter</div>
+                    <div class="package-subtitle">Perfecto para proyectos pequeños</div>
+                    <div class="package-price">4,99 €<span>/mes</span></div>
+                    <div class="price-note">Facturación mensual</div>
+                    <ul class="package-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>1 vCore</strong> CPU</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>2 GB</strong> RAM</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>40 GB</strong> NVMe SSD</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>250 Mbit/s</strong> Velocidad de Puerto</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>Ilimitado</strong> Tráfico</li>
+                        <li><i class="fa-solid fa-check"></i> 1 IPv4 e IPv6</li>
+                        <li><i class="fa-solid fa-check"></i> Acceso Root Completo</li>
+                        <li><i class="fa-solid fa-check"></i> Linux o Windows</li>
+                    </ul>
+                    <a href="#" class="package-btn">Ordenar Ahora</a>
+                </div>
+
+                <!-- VPS Essential (Popular) -->
+                <div class="package-card popular">
+                    <div class="package-name">VPS Essential</div>
+                    <div class="package-subtitle">Opción más popular</div>
+                    <div class="package-price">9,99 €<span>/mes</span></div>
+                    <div class="price-note">Facturación mensual</div>
+                    <ul class="package-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>2 vCores</strong> CPU</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>4 GB</strong> RAM</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>80 GB</strong> NVMe SSD</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>500 Mbit/s</strong> Velocidad de Puerto</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>Ilimitado</strong> Tráfico</li>
+                        <li><i class="fa-solid fa-check"></i> 1 IPv4 e IPv6</li>
+                        <li><i class="fa-solid fa-check"></i> Acceso Root Completo</li>
+                        <li><i class="fa-solid fa-check"></i> Linux o Windows</li>
+                    </ul>
+                    <a href="#" class="package-btn">Ordenar Ahora</a>
+                </div>
+
+                <!-- VPS Comfort -->
+                <div class="package-card">
+                    <div class="package-name">VPS Comfort</div>
+                    <div class="package-subtitle">Para empresas en crecimiento</div>
+                    <div class="package-price">19,99 €<span>/mes</span></div>
+                    <div class="price-note">Facturación mensual</div>
+                    <ul class="package-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>4 vCores</strong> CPU</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>8 GB</strong> RAM</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>160 GB</strong> NVMe SSD</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>1 Gbit/s</strong> Velocidad de Puerto</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>Ilimitado</strong> Tráfico</li>
+                        <li><i class="fa-solid fa-check"></i> 1 IPv4 e IPv6</li>
+                        <li><i class="fa-solid fa-check"></i> Acceso Root Completo</li>
+                        <li><i class="fa-solid fa-check"></i> Linux o Windows</li>
+                    </ul>
+                    <a href="#" class="package-btn">Ordenar Ahora</a>
+                </div>
+
+                <!-- VPS Elite -->
+                <div class="package-card">
+                    <div class="package-name">VPS Elite</div>
+                    <div class="package-subtitle">Máximo rendimiento</div>
+                    <div class="package-price">39,99 €<span>/mes</span></div>
+                    <div class="price-note">Facturación mensual</div>
+                    <ul class="package-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>8 vCores</strong> CPU</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>16 GB</strong> RAM</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>320 GB</strong> NVMe SSD</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>1 Gbit/s</strong> Velocidad de Puerto</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>Ilimitado</strong> Tráfico</li>
+                        <li><i class="fa-solid fa-check"></i> 1 IPv4 e IPv6</li>
+                        <li><i class="fa-solid fa-check"></i> Acceso Root Completo</li>
+                        <li><i class="fa-solid fa-check"></i> Linux o Windows</li>
+                    </ul>
+                    <a href="#" class="package-btn">Ordenar Ahora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-specs">
+        <div class="container">
+            <div class="section-title">
+                <h2>Qué Está Incluido</h2>
+                <p>Cada VPS viene con características de nivel empresarial</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h4>CPUs Más Recientes</h4>
+                    <p>Procesadores Intel Xeon y AMD EPYC</p>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-hard-drive"></i>
+                    <h4>NVMe SSD</h4>
+                    <p>Almacenamiento ultrarápido para máximo rendimiento</p>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h4>Alto Ancho de Banda</h4>
+                    <p>Conexión de hasta 1 Gbit/s</p>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-infinity"></i>
+                    <h4>Tráfico Ilimitado</h4>
+                    <p>Sin límites de ancho de banda ni cargos adicionales</p>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h4>Protección DDoS</h4>
+                    <p>Protección integrada incluida</p>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <h4>Snapshots</h4>
+                    <p>Respaldo y restauración en cualquier momento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-use-cases" style="padding: 80px 0; background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Perfecto Para Cada Caso de Uso</h2>
+                <p>Sea cual sea tu proyecto, tenemos la solución VPS adecuada</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px;">
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-code" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Desarrollo Web</h3>
+                    <p style="color: #666; line-height: 1.6;">Aloja múltiples sitios web, entornos de desarrollo y servidores de prueba con control total.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-database" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Hosting de Bases de Datos</h3>
+                    <p style="color: #666; line-height: 1.6;">Ejecuta MySQL, PostgreSQL, MongoDB o Redis con recursos dedicados y alto rendimiento.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-store" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Comercio Electrónico</h3>
+                    <p style="color: #666; line-height: 1.6;">Impulsa tu tienda online con WooCommerce, Magento o soluciones personalizadas en infraestructura confiable.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-gamepad" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Servidores de Juegos</h3>
+                    <p style="color: #666; line-height: 1.6;">Aloja Minecraft, CS:GO u otros servidores de juegos con baja latencia y alto rendimiento.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-robot" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">Bots y Automatización</h3>
+                    <p style="color: #666; line-height: 1.6;">Ejecuta bots de Discord, bots de trading, web scrapers y scripts de automatización 24/7.</p>
+                </div>
+                <div style="background: #f8f9fa; padding: 30px; border-radius: 12px; border-left: 4px solid #0774FF;">
+                    <div style="width: 50px; height: 50px; background: #0774FF; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                        <i class="fa-solid fa-shield-halved" style="color: white; font-size: 24px;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 10px;">VPN y Seguridad</h3>
+                    <p style="color: #666; line-height: 1.6;">Configura servidores VPN privados, firewalls y herramientas de seguridad para tu organización.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-comparison" style="padding: 80px 0; background: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comparar Planes VPS</h2>
+                <p>Encuentra la solución perfecta para tus requisitos</p>
+            </div>
+            <div style="overflow-x: auto; margin-top: 50px;">
+                <table style="width: 100%; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+                    <thead style="background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%); color: white;">
+                        <tr>
+                            <th style="padding: 20px; text-align: left; font-weight: 700;">Característica</th>
+                            <th style="padding: 20px; text-align: center; font-weight: 700;">Starter</th>
+                            <th style="padding: 20px; text-align: center; font-weight: 700; background: rgba(255,255,255,0.1);">Essential</th>
+                            <th style="padding: 20px; text-align: center; font-weight: 700;">Comfort</th>
+                            <th style="padding: 20px; text-align: center; font-weight: 700;">Elite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">vCPU Cores</td>
+                            <td style="padding: 15px; text-align: center;">1</td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;">2</td>
+                            <td style="padding: 15px; text-align: center;">4</td>
+                            <td style="padding: 15px; text-align: center;">8</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">RAM</td>
+                            <td style="padding: 15px; text-align: center;">2 GB</td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;">4 GB</td>
+                            <td style="padding: 15px; text-align: center;">8 GB</td>
+                            <td style="padding: 15px; text-align: center;">16 GB</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">Almacenamiento NVMe SSD</td>
+                            <td style="padding: 15px; text-align: center;">40 GB</td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;">80 GB</td>
+                            <td style="padding: 15px; text-align: center;">160 GB</td>
+                            <td style="padding: 15px; text-align: center;">320 GB</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">Ancho de Banda</td>
+                            <td style="padding: 15px; text-align: center;">250 Mbit/s</td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;">500 Mbit/s</td>
+                            <td style="padding: 15px; text-align: center;">1 Gbit/s</td>
+                            <td style="padding: 15px; text-align: center;">1 Gbit/s</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">Tráfico</td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-infinity" style="color: #0774FF;"></i> Ilimitado</td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;"><i class="fa-solid fa-infinity" style="color: #0774FF;"></i> Ilimitado</td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-infinity" style="color: #0774FF;"></i> Ilimitado</td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-infinity" style="color: #0774FF;"></i> Ilimitado</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">IPv4 & IPv6</td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <td style="padding: 15px; font-weight: 600;">Protección DDoS</td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center; background: #f8f9fa;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                            <td style="padding: 15px; text-align: center;"><i class="fa-solid fa-check" style="color: #4CAF50;"></i></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px; font-weight: 600;">Precio</td>
+                            <td style="padding: 15px; text-align: center; font-weight: 700; color: #0774FF;">4,99 €/mes</td>
+                            <td style="padding: 15px; text-align: center; font-weight: 700; color: #0774FF; background: #f8f9fa;">9,99 €/mes</td>
+                            <td style="padding: 15px; text-align: center; font-weight: 700; color: #0774FF;">19,99 €/mes</td>
+                            <td style="padding: 15px; text-align: center; font-weight: 700; color: #0774FF;">39,99 €/mes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-features">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Por Qué Elegir StackWeb VPS?</h2>
+                <p>Características empresariales a precios asequibles</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Implementación Instantánea</h3>
+                    <p>Tu VPS está listo en menos de 60 segundos con aprovisionamiento automatizado</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-brands fa-linux"></i>
+                    </div>
+                    <h3>Múltiples Opciones de SO</h3>
+                    <p>Ubuntu, Debian, CentOS, AlmaLinux, Rocky Linux, Windows Server</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3>Recursos Garantizados</h3>
+                    <p>vCPU, RAM y almacenamiento dedicados - nunca compartidos con otros</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-terminal"></i>
+                    </div>
+                    <h3>Full Root Access</h3>
+                    <p>Control completo con acceso SSH/RDP y privilegios sudo</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Escalado Fácil</h3>
+                    <p>Actualiza recursos en cualquier momento a medida que crecen tus necesidades</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3>Soporte Experto 24/7</h3>
+                    <p>Asistencia las 24 horas de especialistas en VPS</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3>99,9% SLA de Tiempo de Actividad</h3>
+                    <p>Infraestructura de nivel empresarial con disponibilidad garantizada</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>IPv4 & IPv6</h3>
+                    <p>Ambas versiones de IP incluidas con cada VPS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-faq" style="padding: 80px 0; background: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Todo lo que necesitas saber sobre hosting VPS</p>
+            </div>
+            <div style="max-width: 900px; margin: 50px auto 0;">
+                <div style="background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Qué es el Hosting VPS?</h3>
+                    <p style="color: #666; line-height: 1.6;">El hosting VPS (Servidor Privado Virtual) te proporciona recursos dedicados en un servidor virtualizado. A diferencia del hosting compartido, obtienes CPU, RAM y almacenamiento garantizados que no se comparten con otros usuarios, lo que te brinda mejor rendimiento y control.</p>
+                </div>
+                <div style="background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Obtengo acceso root?</h3>
+                    <p style="color: #666; line-height: 1.6;">¡Sí! Todos nuestros planes VPS incluyen acceso root completo (Linux) o acceso de administrador (Windows), lo que te da control total para instalar cualquier software, configurar ajustes y administrar tu servidor según tus necesidades.</p>
+                </div>
+                <div style="background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Qué sistema operativo puedo elegir?</h3>
+                    <p style="color: #666; line-height: 1.6;">Ofrecemos una amplia gama de distribuciones Linux (Ubuntu, Debian, CentOS, AlmaLinux, Rocky Linux) y ediciones de Windows Server. Puedes reinstalar o cambiar fácilmente el sistema operativo desde tu panel de control.</p>
+                </div>
+                <div style="background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Puedo actualizar mi VPS más tarde?</h3>
+                    <p style="color: #666; line-height: 1.6;">¡Por supuesto! Puedes actualizar tu plan VPS en cualquier momento para obtener más CPU, RAM o almacenamiento. Las actualizaciones son fluidas con un tiempo de inactividad mínimo.</p>
+                </div>
+                <div style="background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Realmente hay tráfico ilimitado?</h3>
+                    <p style="color: #666; line-height: 1.6;">¡Sí! Todos nuestros planes VPS incluyen tráfico ilimitado sin límites de ancho de banda ni cargos adicionales. Puedes usar todo el ancho de banda que necesites dentro del límite de velocidad de tu puerto.</p>
+                </div>
+                <div style="background: white; border-radius: 12px; padding: 30px; box-shadow: 0 3px 15px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 10px; color: #0774FF;">¿Qué pasa con las copias de seguridad?</h3>
+                    <p style="color: #666; line-height: 1.6;">Proporcionamos funcionalidad de snapshots para que puedas crear copias de seguridad de tu VPS en cualquier momento. Puedes restaurar desde snapshots cuando sea necesario. También están disponibles opciones de copia de seguridad automatizadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vps-cta" style="padding: 80px 0; background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 42px; font-weight: 700; margin-bottom: 20px;">¿Listo Para Comenzar?</h2>
+            <p style="font-size: 20px; opacity: 0.95; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Despliega tu VPS en menos de 60 segundos. Sin tarifas de configuración, sin costos ocultos.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="vps-hosting_s.html#packages" style="background: white; color: #0774FF; padding: 16px 40px; border-radius: 8px; font-size: 18px; font-weight: 600; text-decoration: none; display: inline-block; transition: transform 0.3s;">Ver Todos los Planes</a>
+                <a href="contact-es.html" style="background: rgba(255,255,255,0.2); color: white; padding: 16px 40px; border-radius: 8px; font-size: 18px; font-weight: 600; text-decoration: none; display: inline-block; border: 2px solid white; transition: background 0.3s;">Contactar Ventas</a>
+            </div>
+            <p style="margin-top: 30px; font-size: 14px; opacity: 0.8;">✓ Garantía de Devolución de 30 Días &nbsp;&nbsp; ✓ Soporte 24/7 &nbsp;&nbsp; ✓ 99,9% SLA de Tiempo de Actividad</p>
+        </div>
+    </section>
+
+    <!-- FOOTER AREA -->
+    <footer class="rts-footer site-footer-one section__padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-5 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget w-280">
+                        <a href="index-es.html" aria-label="main page link" class="footer__logo">
+                            <img src="assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                        <p class="brand-desc">Nuestra misión es hacer la vida más fácil para creadores de sitios web y pequeñas empresas.</p>
+                        <div class="footer-contact-email">
+                            <img src="assets/images/icon/email.svg" alt="">
+                            <a href="mailto:info@stackweb.uk">info@stackweb.uk</a>
+                        </div>
+                        <div class="separator site-default-border"></div>
+                        <div class="payment__method">
+                            <h6>Métodos de Pago</h6>
+                            <ul>
+                                <li><img src="assets/images/payment/visa.svg" alt="Visa"></li>
+                                <li><img src="assets/images/payment/master-card.svg" alt="Mastercard"></li>
+                                <li><img src="assets/images/payment/paypal.svg" alt="PayPal"></li>
+                                <li><img src="assets/images/payment/american-express.svg" alt="American Express"></li>
+                                <li><img src="assets/images/payment/blik.svg" alt="BLIK"></li>
+                                <li><img src="assets/images/payment/payu.svg" alt="PayU"></li>
+                                <li><img src="assets/images/payment/wise.svg" alt="Wise"></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Empresa</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="about_s.html">Sobre Nosotros</a></li>
+                                <li><a href="blog_s.html">Noticias</a></li>
+                                <li><a href="contact-es.html">Contacto</a></li>
+                                <li><a href="affiliate_s.html">Programa de Afiliados</a></li>
+                                <li><a href="technology_s.html">Nuestra Tecnología</a></li>
+                                <li><a href="help/index-es.html">Base de Conocimientos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Características</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="domain-checker_s.html">Verificar Dominio</a></li>
+                                <li><a href="domain-transfer_s.html">Transferir Dominio</a></li>
+                                <li><a href="domain-registration_s.html">Registrar Dominio</a></li>
+                                <li><a href="data-center_s.html">Centros de Datos</a></li>
+                                <li><a href="whois_s.html">Whois</a></li>
+                                <li><a href="support_s.html">Soporte</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Hosting</h5>
+                        <div class="rts-footer__widget--menu">
+                            <ul>
+                                <li><a href="hosting_s.html">Hosting Web</a></li>
+                                <li><a href="wordpress-hosting_s.html">Hosting WordPress</a></li>
+                                <li><a href="vps-hosting_s.html">Hosting VPS</a></li>
+                                <li><a href="reseller-hosting_s.html">Hosting Reseller</a></li>
+                                <li><a href="dedicated-hosting_s.html">Servidor Dedicado</a></li>
+                                <li><a href="cloud-hosting_s.html">Hosting en la Nube</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Únete a Nuestro Boletín</h5>
+                        <p>Te enviaremos actualizaciones y ofertas.</p>
+                        <form action="#" class="newsletter mx-40">
+                            <input type="email" class="home-one" name="email" placeholder="Ingresa tu correo" required>
+                            <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
+                            <button type="submit" aria-label="Enviar"><i class="fa-regular fa-arrow-right"></i></button>
+                        </form>
+                        <div class="social__media">
+                            <h5>Redes Sociales</h5>
+                            <div class="social__media--list">
+                                <a href="https://www.facebook.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.linkedin.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rts__footer__copyright is__common">
+            <div class="container">
+                <div class="row">
+                    <div class="footer__copy__wrapper">
+                        <p>&copy; Copyright 2025. Todos los Derechos Reservados.</p>
+                        <div class="rts-footer__tos">
+                            <ul class="d-flex flex-wrap list-unstyled gap-4 m-0">
+                                <li><a href="legal/es/privacy-policy.html">Política de Privacidad</a></li>
+                                <li><a href="legal/es/terms-of-service.html">Términos de Servicio</a></li>
+                                <li><a href="legal/es/cookie-policy.html">Política de Cookies</a></li>
+                                <li><a href="legal/es/acceptable-use-policy.html">Política de Uso Aceptable</a></li>
+                                <li><a href="legal/es/refund-policy.html">Política de Reembolso</a></li>
+                                <li><a href="#" onclick="CookieConsent.openPreferences(); return false;">Configuración de Cookies</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER AREA END -->
+
+    <!-- THEME PRELOADER START -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <!-- THEME PRELOADER END -->
+
+    <!-- All Plugin -->
+    <script defer src="assets/js/plugins.min.js"></script>
+    <script defer src="assets/js/currency/app.js"></script>
+    <script defer src="assets/js/currency-switcher.js"></script>
+    <script defer src="assets/js/main.js"></script>
+
+    <!-- Cookie Consent Banner -->
+    <link rel="stylesheet" href="assets/css/cookie-consent.css">
+    <script src="assets/js/cookie-consent.js"></script>
+</body>
+</html>
+
