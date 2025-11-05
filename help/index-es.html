@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Centro de Ayuda StackWeb - Encuentre guías para comenzar, instalación de WordPress, configuración de email, FTP y DNS.">
+    <meta name="keywords" content="centro de ayuda, base de conocimientos, guía wordpress, configuración email, guía ftp, configuración dns">
+    <link rel="canonical" href="https://stackweb.pl/help/index-es.html">
+    <meta name="robots" content="index, follow">
+    <title>Centro de Ayuda y Base de Conocimientos | StackWeb</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/images/fav.png">
+    <link rel="preload stylesheet" href="../assets/css/plugins.min.css" as="style">
+    <link rel="preload stylesheet" href="../assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="../assets/css/style.css?v=2025.27" as="style">
+    <style>
+        * {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif !important;
+        }
+        .fa, .fas, .far, .fal, .fab, .fad, .fat, [class*="fa-"] {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands", "Font Awesome 5 Free", "Font Awesome 5 Pro", "Font Awesome 5 Brands", "FontAwesome" !important;
+        }
+        .help-hero {
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+            color: white;
+        }
+        .help-hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .help-hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .help-categories {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .category-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .category-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(180deg, #0774FF 0%, #033AA7 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .category-icon i {
+            font-size: 28px;
+            color: white;
+        }
+        .category-card h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+        .category-card p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .guide-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .guide-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .guide-list li:last-child {
+            border-bottom: none;
+        }
+        .guide-list a {
+            color: #0774FF;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: color 0.3s;
+        }
+        .guide-list a:hover {
+            color: #033AA7;
+        }
+        .guide-list i {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER AREA -->
+    <header class="rts-header style-one header__default header--sticky">
+        <div class="rts-ht rts-ht__bg">
+            <div class="container">
+                <div class="row">
+                    <div class="rts-ht__wrapper">
+                        <div class="rts-ht__promo">
+                            <p><img class="icon" src="../assets/images/icon/tag--group.svg" alt="">
+                                <strong>Promo:</strong> 30% off your first purchase + hosting from <strong class="promo-price">£2.99/mo.</strong>
+                            </p>
+                        </div>
+                        <div class="rts-ht__links">
+                            <div class="live-chat-has-dropdown">
+                                <a href="#" class="live__chat"><img src="../assets/images/icon/forum.svg" alt="" class="icon">Live Chat</a>
+                            </div>
+                            <div class="header-separator"></div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://webmail.polcloud.eu" class="login__link" target="_blank"><img src="../assets/images/icon/email.svg" alt="" class="icon">Webmail</a>
+                            </div>
+                            <div class="login-btn-has-dropdown">
+                                <a href="https://polcloud.eu/index.php?rp=/login" class="login__link login__link--primary"><img src="../assets/images/icon/person.svg" alt="" class="icon">Login</a>
+                            </div>
+                            <div class="easy-language-switcher switcher-list-content">
+                                <form action="#" id="easy_language_switcher_form" class="easy_language_switcher_form">
+                                    <button type="button" class="easy-language-switcher-toggle">
+                                        <img src="../assets/images/flags/es.svg" alt="Español" class="flag-icon-inline">
+                                        <span class="language-code">ES</span>
+                                        <span class="dropdown-icon"></span>
+                                    </button>
+                                    <ul class="easy-language-switcher-select list has-flag">
+                                        <li data-language="pl" class="language-option">
+                                            <img src="../assets/images/flags/pl.svg" alt="Polish" class="flag-icon">
+                                            <span>Polski</span>
+                                        </li>
+                                        <li data-language="en" class="language-option">
+                                            <img src="../assets/images/flags/gb.svg" alt="English" class="flag-icon">
+                                            <span>English</span>
+                                        </li>
+                                        <li data-language="de" class="language-option">
+                                            <img src="../assets/images/flags/de.svg" alt="German" class="flag-icon">
+                                            <span>Deutsch</span>
+                                        </li>
+                                        <li data-language="es" class="language-option active">
+                                            <img src="../assets/images/flags/es.svg" alt="Spanish" class="flag-icon">
+                                            <span>Español</span>
+                                        </li>
+                                    </ul>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="rts-header__wrapper">
+                    <div class="rts-header__logo">
+                        <a href="../index-es.html" class="site-logo">
+                            <img class="logo-white" src="../assets/images/logo/stackweb-logo.png" alt="StackWeb">
+                            <img class="logo-dark" src="../assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                    </div>
+                    <nav class="rts-header__menu" id="mobile-menu">
+                        <div class="hostie-menu">
+                            <ul class="list-unstyled hostie-desktop-menu">
+                                <li class="menu-item hostie-has-dropdown mega-menu">
+                                    <a href="#" class="hostie-dropdown-main-element">Hosting</a>
+                                    <div class="rts-mega-menu">
+                                        <div class="wrapper">
+                                            <div class="row g-0">
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="../hosting_s.html"><img src="../assets/images/mega-menu/shared-hosting-icon.svg" alt="icon"><div class="info"><p>Website Hosting</p><span>Fast and reliable website hosting</span></div></a></li>
+                                                        <li><a href="../wordpress-hosting_s.html"><img src="../assets/images/mega-menu/wordpress-hosting-icon.svg" alt="icon"><div class="info"><p>WordPress Hosting</p><span>Optimised for WordPress</span></div></a></li>
+                                                        <li><a href="../vps-hosting.html"><img src="../assets/images/mega-menu/vps-hosting-icon.svg" alt="icon"><div class="info"><p>VPS Hosting</p><span>Complete control and power</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <ul class="mega-menu-item">
+                                                        <li><a href="../reseller-hosting.html"><img src="../assets/images/mega-menu/reseller-hosting-icon.svg" alt="icon"><div class="info"><p>Reseller Hosting</p><span>Sell hosting under your own brand</span></div></a></li>
+                                                        <li><a href="../dedicated-hosting.html"><img src="../assets/images/mega-menu/dedicated-hosting-icon.svg" alt="icon"><div class="info"><p>Dedicated Server</p><span>100% resources just for you</span></div></a></li>
+                                                        <li><a href="../cloud-hosting.html"><img src="../assets/images/mega-menu/cloud-hosting-icon.svg" alt="icon"><div class="info"><p>Cloud Hosting</p><span>Scalability and high availability</span></div></a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Email</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="../email-hosting_s.html">Standard Email Hosting</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../microsoft365-business_s.html">Microsoft 365 Business</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../microsoft365-unlimited_s.html">Microsoft 365 Unlimited</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Domains</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="../domain-checker.html">Check Domain</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../domain-registration.html">Register Domain</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../domain-transfer.html">Transfer Domain</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../whois.html">Whois</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">SSL Certificates</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="../ssl-certificates_s.html">SSL Overview</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../ssl-certificates_s.html#letsencrypt">Let's Encrypt (Free)</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../ssl-certificates_s.html#positivessl">Comodo PositiveSSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../ssl-certificates_s.html#ovssl">Comodo OV SSL</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../ssl-certificates_s.html#evssl">Comodo EV SSL</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item hostie-has-dropdown">
+                                    <a href="#" class="hostie-dropdown-main-element">Support</a>
+                                    <ul class="hostie-submenu list-unstyled menu-pages">
+                                        <li class="nav-item"><a class="nav-link" href="index-es.html">Help Center</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../support.html">Contact Support</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../faq.html">FAQ</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="../data-center.html">Data Centers</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="../contact.html" class="hostie-dropdown-main-element">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="rts-header__right">
+                        <div class="easy-currency-switcher switcher-list-content">
+                            <form action="#" id="easy_currency_switcher_form" class="easy_currency_switcher_form">
+                                <button type="button" class="easy-currency-switcher-toggle"><span class="currency-code"></span> <span class="dropdown-icon"></span></button>
+                                <ul class="easy-currency-switcher-select list has-flag"></ul>
+                            </form>
+                        </div>
+                        <button id="menu-btn" aria-label="Menu" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER AREA END -->
+
+    <section class="help-hero">
+        <div class="container">
+            <h1>Centro de Ayuda y Base de Conocimientos</h1>
+            <p>Encuentre guías y tutoriales útiles para aprovechar al máximo sus servicios de hosting de StackWeb</p>
+        </div>
+    </section>
+
+    <section class="help-categories">
+        <div class="container">
+            <div class="category-grid">
+                <!-- Getting Started -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Primeros Pasos</h3>
+                    <p>Guías esenciales para comenzar con su cuenta de hosting</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Account Setup Guide</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Control Panel Overview</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Domain Connection</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> First Website Setup</a></li>
+                    </ul>
+                </div>
+
+                <!-- WordPress Installation -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-brands fa-wordpress"></i>
+                    </div>
+                    <h3>Instalación de WordPress</h3>
+                    <p>Guías paso a paso para instalar y administrar WordPress</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> One-Click WordPress Install</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Manual WordPress Installation</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> WordPress Migration Guide</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> WordPress Security Best Practices</a></li>
+                    </ul>
+                </div>
+
+                <!-- Email Setup -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3>Configuración de Email</h3>
+                    <p>Configure cuentas de correo y clientes para su dominio</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Create Email Account</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Configure Outlook</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Configure Gmail/Mobile</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Webmail Access</a></li>
+                    </ul>
+                </div>
+
+                <!-- FTP Guide -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <h3>Guía de FTP</h3>
+                    <p>Aprenda a subir y administrar archivos usando FTP</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> FTP Account Setup</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> FileZilla Configuration</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> SFTP vs FTP</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> File Permissions Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- DNS Configuration -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Configuración DNS</h3>
+                    <p>Administre registros DNS y configuración de dominio</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> DNS Records Explained</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Change Nameservers</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Add A Record</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Configure MX Records</a></li>
+                    </ul>
+                </div>
+
+                <!-- SSL Certificates -->
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3>Certificados SSL</h3>
+                    <p>Asegure su sitio web con SSL/HTTPS</p>
+                    <ul class="guide-list">
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Install Free SSL</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Force HTTPS Redirect</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> SSL Troubleshooting</a></li>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Renew SSL Certificate</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER AREA -->
+    <footer class="rts-footer site-footer-one section__padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-5 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget w-280">
+                        <a href="../index-es.html" aria-label="main page link" class="footer__logo">
+                            <img src="../assets/images/logo/stackweb-logo-dark.png" alt="StackWeb">
+                        </a>
+                        <p class="brand-desc">Our mission is to make life easier for website creators and small businesses.</p>
+                        <div class="footer-contact-email">
+                            <img src="../assets/images/icon/email.svg" alt="">
+                            <a href="mailto:info@stackweb.es">info@stackweb.es</a>
+                        </div>
+                        <div class="separator site-default-border"></div>
+                        <div class="payment__method">
+                            <h6>Payment Methods</h6>
+                            <ul>
+                                <li><img src="../assets/images/payment/visa.svg" alt="Visa"></li>
+                                <li><img src="../assets/images/payment/master-card.svg" alt="Mastercard"></li>
+                                <li><img src="../assets/images/payment/paypal.svg" alt="PayPal"></li>
+                                <li><img src="../assets/images/payment/american-express.svg" alt="American Express"></li>
+                                <li><img src="../assets/images/payment/blik.svg" alt="BLIK"></li>
+                                <li><img src="../assets/images/payment/payu.svg" alt="PayU"></li>
+                                <li><img src="../assets/images/payment/wise.svg" alt="Wise"></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Company</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="../about.html">About Us</a></li>
+                                <li><a href="../blog.html">News</a></li>
+                                <li><a href="../contact.html">Contact</a></li>
+                                <li><a href="../affiliate.html">Affiliate Program</a></li>
+                                <li><a href="../technology.html">Our Technology</a></li>
+                                <li><a href="index-es.html">Knowledge Base</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget extra-padding">
+                        <h5 class="widget-title">Features</h5>
+                        <div class="rts-footer__widget--menu ">
+                            <ul>
+                                <li><a href="../domain-checker.html">Check Domain</a></li>
+                                <li><a href="../domain-transfer.html">Transfer Domain</a></li>
+                                <li><a href="../domain-registration.html">Domain Registration</a></li>
+                                <li><a href="../data-centers.html">Data Centers</a></li>
+                                <li><a href="../whois.html">Whois</a></li>
+                                <li><a href="../support.html">Support</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Hosting</h5>
+                        <div class="rts-footer__widget--menu">
+                            <ul>
+                                <li><a href="../shared-hosting.html">Website Hosting</a></li>
+                                <li><a href="../wordpress-hosting.html">WordPress Hosting</a></li>
+                                <li><a href="../vps-hosting.html">VPS Hosting</a></li>
+                                <li><a href="../reseller-hosting.html">Reseller Hosting</a></li>
+                                <li><a href="../dedicated-hosting.html">Dedicated Server</a></li>
+                                <li><a href="../cloud-hosting.html">Cloud Hosting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 rts-footer__widget--column">
+                    <div class="rts-footer__widget footer__widget">
+                        <h5 class="widget-title">Join Our Newsletter</h5>
+                        <p>We'll send you updates and offers.</p>
+                        <form action="#" class="newsletter mx-40">
+                            <input type="email" class="home-one" name="email" placeholder="Enter your email" required>
+                            <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
+                            <button type="submit" aria-label="Submit"><i class="fa-regular fa-arrow-right"></i></button>
+                        </form>
+                        <div class="social__media">
+                            <h5>Social Media</h5>
+                            <div class="social__media--list">
+                                <a href="https://www.facebook.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.linkedin.com" aria-label="social-link" target="_blank" class="media"><i class="fa-brands fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rts__footer__copyright is__common">
+            <div class="container">
+                <div class="row">
+                    <div class="footer__copy__wrapper">
+                        <p>&copy; Copyright 2025. All Rights Reserved.</p>
+                        <div class="rts-footer__tos">
+                            <ul class="d-flex flex-wrap list-unstyled gap-4 m-0">
+                                <li><a href="../legal/es/privacy-policy.html">Privacy Policy</a></li>
+                                <li><a href="../legal/es/terms-of-service.html">Terms of Service</a></li>
+                                <li><a href="../legal/es/cookie-policy.html">Cookie Policy</a></li>
+                                <li><a href="../legal/es/acceptable-use-policy.html">Acceptable Use Policy</a></li>
+                                <li><a href="../legal/es/refund-policy.html">Refund Policy</a></li>
+                                <li><a href="#" onclick="CookieConsent.openPreferences(); return false;">Cookie Settings</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER AREA END -->
+
+    <!-- THEME PRELOADER START -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <!-- THEME PRELOADER END -->
+
+    <!-- All Plugin -->
+    <script defer src="../assets/js/plugins.min.js"></script>
+    <script defer src="../assets/js/currency/app.js"></script>
+    <script defer src="../assets/js/currency-switcher.js"></script>
+    <script defer src="../assets/js/main.js"></script>
+
+    <!-- Cookie Consent Banner -->
+    <link rel="stylesheet" href="../assets/css/cookie-consent.css">
+    <script src="../assets/js/cookie-consent.js"></script>
+</body>
+</html>
+
+</body>
+</html>
+
+
+</script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="120" height="48">
+  <!-- Przelewy24 official logo with transparent background -->
+  
+  <!-- Gray arc segments above -->
+  <g opacity="0.3">
+    <path d="M 60 15 Q 80 5 100 15" stroke="#999999" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 110 15 Q 125 8 140 15" stroke="#999999" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 145 18 L 175 18" stroke="#999999" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Red "Przelewy" text -->
+  <text x="20" y="55" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4002A" style="font-style: italic;">Przelewy</text>
+  
+  <!-- Gray "24" text -->
+  <text x="145" y="55" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#999999" style="font-style: italic;">24</text>
+</svg>

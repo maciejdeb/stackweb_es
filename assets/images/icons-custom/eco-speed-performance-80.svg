@@ -1,0 +1,43 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Eco-Friendly Speed/Performance Icon -->
+  <defs>
+    <linearGradient id="speedEcoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9800;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#speedEcoGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Lightning Bolt (Speed) -->
+  <path d="M 45 18 L 32 42 L 42 42 L 35 62 L 52 36 L 42 36 Z" 
+        fill="url(#speedEcoGradient)"/>
+  
+  <!-- Speed Lines -->
+  <line x1="58" y1="28" x2="68" y2="28" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="60" y1="34" x2="70" y2="34" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="58" y1="40" x2="68" y2="40" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <line x1="12" y1="28" x2="22" y2="28" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="10" y1="34" x2="20" y2="34" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="12" y1="40" x2="22" y2="40" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Green Energy Badge -->
+  <circle cx="60" cy="56" r="10" fill="url(#greenGradient)"/>
+  <path d="M 56 56 Q 60 52 64 56 Q 60 60 56 56 Z" fill="white"/>
+  <line x1="60" y1="52" x2="60" y2="60" stroke="white" stroke-width="1.5"/>
+  
+  <!-- Eco Meter -->
+  <path d="M 20 56 Q 20 48 28 48 Q 36 48 36 56" stroke="#4CAF50" stroke-width="2.5" fill="none"/>
+  <line x1="28" y1="48" x2="28" y2="44" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="28" cy="42" r="2" fill="#4CAF50"/>
+  
+  <!-- NVMe Badge -->
+  <rect x="24" y="64" width="32" height="8" rx="2" fill="#0774FF" opacity="0.2"/>
+  <text x="28" y="70" font-family="sans-serif" font-size="7" fill="#0774FF" font-weight="700">NVMe SSD</text>
+</svg>

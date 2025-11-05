@@ -1,0 +1,500 @@
+/* ========================================
+   StackWeb Custom Branded Animations
+   Unique animations for StackWeb hosting
+   ======================================== */
+
+/* ==========================================
+   1. STACKWEB SIGNATURE ANIMATIONS
+   ========================================== */
+
+/* StackWeb Float In - Signature entrance */
+@keyframes stackweb-float-in {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+        filter: blur(5px);
+    }
+    60% {
+        opacity: 0.8;
+        transform: translateY(-5px) scale(1.01);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* StackWeb Slide In - From sides with bounce */
+@keyframes stackweb-slide-in-left {
+    0% {
+        opacity: 0;
+        transform: translateX(-60px) rotate(-2deg);
+    }
+    70% {
+        transform: translateX(5px) rotate(0.5deg);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) rotate(0);
+    }
+}
+
+@keyframes stackweb-slide-in-right {
+    0% {
+        opacity: 0;
+        transform: translateX(60px) rotate(2deg);
+    }
+    70% {
+        transform: translateX(-5px) rotate(-0.5deg);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) rotate(0);
+    }
+}
+
+/* StackWeb Scale Pop - Attention grabber */
+@keyframes stackweb-scale-pop {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* StackWeb Fade Up - Elegant rise */
+@keyframes stackweb-fade-up {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   2. HOSTING-SPECIFIC ANIMATIONS
+   ========================================== */
+
+/* Server Pulse - For hosting features */
+@keyframes stackweb-server-pulse {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(7, 116, 255, 0.2),
+                    0 0 40px rgba(7, 116, 255, 0.1);
+        transform: scale(1);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(7, 116, 255, 0.4),
+                    0 0 60px rgba(7, 116, 255, 0.2);
+        transform: scale(1.02);
+    }
+}
+
+/* Data Flow - For connectivity features */
+@keyframes stackweb-data-flow {
+    0% {
+        background-position: 0% 50%;
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        background-position: 100% 50%;
+        opacity: 0.6;
+    }
+}
+
+/* Network Connect - For infrastructure */
+@keyframes stackweb-network-connect {
+    0% {
+        stroke-dashoffset: 1000;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+}
+
+/* Uptime Indicator - For reliability features */
+@keyframes stackweb-uptime-glow {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+        background: rgba(76, 175, 80, 0.1);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(76, 175, 80, 0.6);
+        background: rgba(76, 175, 80, 0.2);
+    }
+}
+
+/* ==========================================
+   3. INTERACTIVE HOVER ANIMATIONS
+   ========================================== */
+
+/* Card Lift - For pricing/feature cards */
+@keyframes stackweb-card-lift {
+    0% {
+        transform: translateY(0);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    100% {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 60px rgba(7, 116, 255, 0.15);
+    }
+}
+
+/* Icon Bounce - For feature icons */
+@keyframes stackweb-icon-bounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    25% {
+        transform: translateY(-8px) scale(1.05);
+    }
+    50% {
+        transform: translateY(-4px) scale(1.02);
+    }
+    75% {
+        transform: translateY(-6px) scale(1.03);
+    }
+}
+
+/* Button Shine - For CTA buttons */
+@keyframes stackweb-button-shine {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 200%;
+    }
+}
+
+/* ==========================================
+   4. BACKGROUND ANIMATIONS
+   ========================================== */
+
+/* Gradient Shift - For hero backgrounds */
+@keyframes stackweb-gradient-shift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Particle Float - For decorative elements */
+@keyframes stackweb-particle-float {
+    0%, 100% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 0.4;
+    }
+    25% {
+        transform: translateY(-20px) translateX(10px) rotate(90deg);
+        opacity: 0.6;
+    }
+    50% {
+        transform: translateY(-30px) translateX(-5px) rotate(180deg);
+        opacity: 0.8;
+    }
+    75% {
+        transform: translateY(-15px) translateX(-10px) rotate(270deg);
+        opacity: 0.6;
+    }
+}
+
+/* Wave Motion - For decorative backgrounds */
+@keyframes stackweb-wave {
+    0% {
+        transform: translateX(0) translateY(0);
+    }
+    50% {
+        transform: translateX(-25px) translateY(-10px);
+    }
+    100% {
+        transform: translateX(0) translateY(0);
+    }
+}
+
+/* ==========================================
+   5. UTILITY ANIMATION CLASSES
+   ========================================== */
+
+/* Apply animations with classes */
+.stackweb-animate-float-in {
+    animation: stackweb-float-in 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.stackweb-animate-slide-left {
+    animation: stackweb-slide-in-left 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.stackweb-animate-slide-right {
+    animation: stackweb-slide-in-right 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.stackweb-animate-scale-pop {
+    animation: stackweb-scale-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.stackweb-animate-fade-up {
+    animation: stackweb-fade-up 0.8s ease-out forwards;
+}
+
+/* Delay utilities */
+.stackweb-delay-100 { animation-delay: 0.1s; }
+.stackweb-delay-200 { animation-delay: 0.2s; }
+.stackweb-delay-300 { animation-delay: 0.3s; }
+.stackweb-delay-400 { animation-delay: 0.4s; }
+.stackweb-delay-500 { animation-delay: 0.5s; }
+.stackweb-delay-600 { animation-delay: 0.6s; }
+.stackweb-delay-700 { animation-delay: 0.7s; }
+.stackweb-delay-800 { animation-delay: 0.8s; }
+
+/* Initial state for animations */
+.stackweb-animate-float-in,
+.stackweb-animate-slide-left,
+.stackweb-animate-slide-right,
+.stackweb-animate-scale-pop,
+.stackweb-animate-fade-up {
+    opacity: 0;
+}
+
+/* ==========================================
+   6. HOVER EFFECTS
+   ========================================== */
+
+/* Pricing Card Hover */
+.stackweb-pricing-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stackweb-pricing-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(7, 116, 255, 0.2);
+}
+
+/* Feature Icon Hover */
+.stackweb-feature-icon {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.stackweb-feature-icon:hover {
+    animation: stackweb-icon-bounce 0.6s ease;
+}
+
+/* Button with Shine Effect */
+.stackweb-button-shine {
+    position: relative;
+    overflow: hidden;
+}
+
+.stackweb-button-shine::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    transition: left 0.5s;
+}
+
+.stackweb-button-shine:hover::before {
+    animation: stackweb-button-shine 0.8s;
+}
+
+/* ==========================================
+   7. SCROLL-TRIGGERED ANIMATIONS
+   ========================================== */
+
+/* Fade in on scroll */
+.stackweb-scroll-fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.stackweb-scroll-fade.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Scale on scroll */
+.stackweb-scroll-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.stackweb-scroll-scale.is-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Slide from left on scroll */
+.stackweb-scroll-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.stackweb-scroll-left.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Slide from right on scroll */
+.stackweb-scroll-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.stackweb-scroll-right.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* ==========================================
+   8. PERFORMANCE OPTIMIZATIONS
+   ========================================== */
+
+/* Use GPU acceleration */
+.stackweb-animate-float-in,
+.stackweb-animate-slide-left,
+.stackweb-animate-slide-right,
+.stackweb-animate-scale-pop,
+.stackweb-animate-fade-up,
+.stackweb-pricing-card,
+.stackweb-feature-icon {
+    will-change: transform, opacity;
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .stackweb-animate-float-in,
+    .stackweb-animate-slide-left,
+    .stackweb-animate-slide-right,
+    .stackweb-animate-scale-pop,
+    .stackweb-animate-fade-up {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ==========================================
+   9. RESPONSIVE ADJUSTMENTS
+   ========================================== */
+
+@media (max-width: 768px) {
+    /* Reduce animation intensity on mobile */
+    @keyframes stackweb-float-in {
+        0% {
+            opacity: 0;
+            transform: translateY(20px) scale(0.98);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+    }
+    
+    .stackweb-pricing-card:hover {
+        transform: translateY(-5px) scale(1.01);
+    }
+}
+
+/* ==========================================
+   10. SPECIAL EFFECTS
+   ========================================== */
+
+/* Loading Shimmer */
+@keyframes stackweb-shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.stackweb-shimmer {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 0%,
+        #e0e0e0 20%,
+        #f0f0f0 40%,
+        #f0f0f0 100%
+    );
+    background-size: 1000px 100%;
+    animation: stackweb-shimmer 2s infinite linear;
+}
+
+/* Success Checkmark Animation */
+@keyframes stackweb-checkmark {
+    0% {
+        stroke-dashoffset: 100;
+    }
+    100% {
+        stroke-dashoffset: 0;
+    }
+}
+
+.stackweb-checkmark {
+    stroke-dasharray: 100;
+    animation: stackweb-checkmark 0.6s ease-in-out forwards;
+}
+
+/* Typing Effect */
+@keyframes stackweb-typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes stackweb-blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.stackweb-typing {
+    overflow: hidden;
+    border-right: 2px solid #0774FF;
+    white-space: nowrap;
+    animation: 
+        stackweb-typing 3s steps(40) 1s forwards,
+        stackweb-blink 0.75s step-end infinite;
+}

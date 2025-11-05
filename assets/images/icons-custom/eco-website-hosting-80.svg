@@ -1,0 +1,42 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Eco-Friendly Website Hosting Icon - Enhanced with Green Theme -->
+  <defs>
+    <linearGradient id="ecoWebGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle with Green Theme -->
+  <circle cx="40" cy="40" r="36" stroke="url(#ecoWebGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Globe/Earth -->
+  <circle cx="40" cy="40" r="24" fill="#4CAF50" opacity="0.1"/>
+  <circle cx="40" cy="40" r="24" stroke="#4CAF50" stroke-width="2.5" fill="none"/>
+  
+  <!-- Continents (simplified) -->
+  <path d="M 30 35 Q 35 30 40 32 Q 45 34 48 30" stroke="#4CAF50" stroke-width="2" fill="none"/>
+  <path d="M 28 45 Q 32 42 38 44 Q 42 46 46 43" stroke="#4CAF50" stroke-width="2" fill="none"/>
+  
+  <!-- Leaf Symbol (Eco) -->
+  <path d="M 52 28 Q 58 28 60 34 Q 58 40 52 40 Q 52 34 52 28 Z" fill="#4CAF50"/>
+  <line x1="52" y1="28" x2="52" y2="40" stroke="#2E7D32" stroke-width="1.5"/>
+  
+  <!-- Server Connection -->
+  <rect x="32" y="14" width="16" height="6" rx="1" fill="url(#blueAccent)" opacity="0.3"/>
+  <line x1="40" y1="20" x2="40" y2="28" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2"/>
+  
+  <!-- Renewable Energy Symbol -->
+  <circle cx="24" cy="28" r="6" fill="#FFC107" opacity="0.2"/>
+  <path d="M 24 24 L 26 28 L 22 28 Z" fill="#FFC107"/>
+  <path d="M 24 32 L 22 28 L 26 28 Z" fill="#FFC107"/>
+  
+  <!-- Data Flow (Green) -->
+  <circle cx="56" cy="44" r="2" fill="#4CAF50">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

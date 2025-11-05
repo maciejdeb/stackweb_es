@@ -1,0 +1,635 @@
+/* Enhanced Professional Hero Graphic with 3D Effect */
+
+.hero-enhanced-container {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+    transform-style: preserve-3d;
+}
+
+/* Main Server Illustration with 3D Transform */
+.server-illustration {
+    position: relative;
+    width: 420px;
+    height: 420px;
+    z-index: 2;
+    transform: rotateX(5deg) rotateY(-8deg);
+    transform-style: preserve-3d;
+    animation: illustration3DFloat 8s ease-in-out infinite;
+}
+
+@keyframes illustration3DFloat {
+    0%, 100% {
+        transform: rotateX(5deg) rotateY(-8deg) translateZ(0);
+    }
+    50% {
+        transform: rotateX(8deg) rotateY(-12deg) translateZ(20px);
+    }
+}
+
+/* Central Server Tower */
+.server-tower {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 280px;
+    height: 360px;
+    transform-style: preserve-3d;
+}
+
+/* Server Rack Layers with 3D Depth */
+.server-rack {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 85px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #e3e8ef;
+    border-radius: 12px;
+    box-shadow: 
+        0 15px 35px rgba(7, 116, 255, 0.12),
+        0 5px 15px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8),
+        inset -2px 0 4px rgba(0, 0, 0, 0.05);
+    animation: rackFloat 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+/* 3D Side Panel Effect */
+.server-rack::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -8px;
+    width: 8px;
+    height: 100%;
+    background: linear-gradient(180deg, #d0d5dd 0%, #e3e8ef 100%);
+    border-radius: 0 12px 12px 0;
+    transform: skewY(-2deg);
+    box-shadow: inset -1px 0 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 3D Bottom Panel Effect */
+.server-rack::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #d0d5dd 0%, #e3e8ef 50%, #d0d5dd 100%);
+    border-radius: 0 0 12px 12px;
+    transform: skewX(-1deg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.server-rack-1 {
+    top: 0;
+    animation-delay: 0s;
+}
+
+.server-rack-2 {
+    top: 95px;
+    animation-delay: 0.5s;
+}
+
+.server-rack-3 {
+    top: 190px;
+    animation-delay: 1s;
+}
+
+.server-rack-4 {
+    top: 285px;
+    animation-delay: 1.5s;
+}
+
+@keyframes rackFloat {
+    0%, 100% {
+        transform: translateY(0) translateZ(0);
+    }
+    50% {
+        transform: translateY(-8px) translateZ(15px);
+    }
+}
+
+/* Server Details */
+.rack-content {
+    position: relative;
+    height: 100%;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LED Indicators */
+.led-strip {
+    display: flex;
+    gap: 6px;
+}
+
+.led {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e0e0e0;
+}
+
+.led.active {
+    background: #4CAF50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+    animation: ledBlink 2s ease-in-out infinite;
+}
+
+.led.active-blue {
+    background: #0774FF;
+    box-shadow: 0 0 8px rgba(7, 116, 255, 0.6);
+    animation: ledBlink 2s ease-in-out infinite 0.3s;
+}
+
+@keyframes ledBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+/* Ventilation Slots */
+.vent-slots {
+    display: flex;
+    gap: 3px;
+}
+
+.vent-slot {
+    width: 2px;
+    height: 40px;
+    background: linear-gradient(180deg, #e0e0e0 0%, #f5f5f5 100%);
+    border-radius: 1px;
+}
+
+/* Power Indicator with 3D Effect */
+.power-indicator {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #0774FF 0%, #2D86FF 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 14px;
+    box-shadow: 
+        0 6px 16px rgba(7, 116, 255, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+    transform: translateZ(10px);
+    position: relative;
+}
+
+.power-indicator::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(135deg, rgba(7, 116, 255, 0.4), rgba(45, 134, 255, 0.4));
+    border-radius: 8px;
+    z-index: -1;
+    filter: blur(8px);
+    opacity: 0;
+    animation: iconGlow 2s ease-in-out infinite;
+}
+
+@keyframes iconGlow {
+    0%, 100% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* Connection Lines */
+.connection-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 10px;
+    background: linear-gradient(180deg, #0774FF 0%, transparent 100%);
+    z-index: 1;
+}
+
+.connection-1 {
+    top: 85px;
+}
+
+.connection-2 {
+    top: 180px;
+}
+
+.connection-3 {
+    top: 275px;
+}
+
+/* Feature Badges - Floating with 3D */
+.feature-badge-enhanced {
+    position: absolute;
+    background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%);
+    border: 1px solid #e3e8ef;
+    border-radius: 10px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 
+        0 12px 32px rgba(7, 116, 255, 0.15),
+        0 4px 12px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    animation: badgeFloat 5s ease-in-out infinite;
+    z-index: 3;
+    transform-style: preserve-3d;
+    transform: translateZ(30px);
+}
+
+.feature-badge-enhanced::before {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 8px;
+    right: 8px;
+    height: 8px;
+    background: rgba(7, 116, 255, 0.1);
+    border-radius: 50%;
+    filter: blur(6px);
+    animation: shadowPulse 5s ease-in-out infinite;
+}
+
+@keyframes shadowPulse {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.2);
+    }
+}
+
+.badge-icon-enhanced {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0774FF 0%, #2D86FF 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 16px;
+    flex-shrink: 0;
+    box-shadow: 
+        0 4px 12px rgba(7, 116, 255, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+    transform: translateZ(5px);
+}
+
+.badge-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.badge-label-enhanced {
+    font-size: 10px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.badge-value-enhanced {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2D3C58;
+}
+
+/* Badge Positions with Depth Variation */
+.badge-ssl {
+    top: 40px;
+    left: -60px;
+    animation-delay: 0s;
+}
+
+.badge-ssl::before {
+    animation-delay: 0s;
+}
+
+.badge-speed {
+    top: 160px;
+    right: -70px;
+    animation-delay: 1s;
+}
+
+.badge-speed::before {
+    animation-delay: 1s;
+}
+
+.badge-uptime {
+    bottom: 40px;
+    left: -50px;
+    animation-delay: 2s;
+}
+
+.badge-uptime::before {
+    animation-delay: 2s;
+}
+
+@keyframes badgeFloat {
+    0%, 100% {
+        transform: translateY(0) translateZ(30px) rotateX(0deg);
+    }
+    50% {
+        transform: translateY(-12px) translateZ(45px) rotateX(5deg);
+    }
+}
+
+/* Network Nodes with 3D Depth */
+.network-node {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #e3e8ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 
+        0 10px 30px rgba(7, 116, 255, 0.15),
+        0 4px 12px rgba(0, 0, 0, 0.08),
+        inset 0 2px 4px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.05);
+    animation: nodeFloat 7s ease-in-out infinite;
+    z-index: 1;
+    transform-style: preserve-3d;
+}
+
+.network-node::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(7, 116, 255, 0.2) 0%, transparent 70%);
+    z-index: -1;
+    animation: nodeRing 3s ease-in-out infinite;
+}
+
+@keyframes nodeRing {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(1.3);
+        opacity: 0;
+    }
+}
+
+.node-icon {
+    font-size: 24px;
+    color: #0774FF;
+}
+
+.node-1 {
+    top: 20px;
+    right: 40px;
+    animation-delay: 0s;
+}
+
+.node-2 {
+    bottom: 80px;
+    right: 20px;
+    animation-delay: 1.5s;
+}
+
+.node-3 {
+    top: 50%;
+    left: -40px;
+    animation-delay: 3s;
+}
+
+@keyframes nodeFloat {
+    0%, 100% {
+        transform: translateY(0) translateZ(20px) scale(1);
+    }
+    50% {
+        transform: translateY(-15px) translateZ(40px) scale(1.05);
+    }
+}
+
+/* Data Flow Particles */
+.data-particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #0774FF;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(7, 116, 255, 0.6);
+    animation: particleFlow 4s ease-in-out infinite;
+}
+
+.particle-1 {
+    top: 10%;
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.particle-2 {
+    top: 30%;
+    right: 15%;
+    animation-delay: 1s;
+}
+
+.particle-3 {
+    top: 60%;
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.particle-4 {
+    bottom: 20%;
+    right: 25%;
+    animation-delay: 3s;
+}
+
+@keyframes particleFlow {
+    0%, 100% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5);
+    }
+    20% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-80px) scale(1);
+    }
+    80% {
+        opacity: 0.8;
+    }
+}
+
+/* Background Grid */
+.grid-background {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(7, 116, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(7, 116, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: 0;
+    animation: gridMove 20s linear infinite;
+}
+
+@keyframes gridMove {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(40px, 40px);
+    }
+}
+
+/* Glow Effect */
+.central-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(7, 116, 255, 0.08) 0%, transparent 70%);
+    z-index: 0;
+    animation: glowPulse 4s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        opacity: 0.5;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .hero-enhanced-container {
+        height: 450px;
+    }
+    
+    .server-illustration {
+        width: 360px;
+        height: 360px;
+    }
+    
+    .server-tower {
+        width: 240px;
+        height: 320px;
+    }
+    
+    .server-rack {
+        height: 75px;
+    }
+    
+    .server-rack-2 {
+        top: 82px;
+    }
+    
+    .server-rack-3 {
+        top: 164px;
+    }
+    
+    .server-rack-4 {
+        top: 246px;
+    }
+    
+    .feature-badge-enhanced {
+        padding: 10px 14px;
+    }
+    
+    .badge-icon-enhanced {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+    
+    .badge-value-enhanced {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-enhanced-container {
+        height: 400px;
+    }
+    
+    .server-illustration {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .server-tower {
+        width: 200px;
+        height: 280px;
+    }
+    
+    .server-rack {
+        height: 65px;
+    }
+    
+    .server-rack-2 {
+        top: 72px;
+    }
+    
+    .server-rack-3 {
+        top: 144px;
+    }
+    
+    .server-rack-4 {
+        top: 216px;
+    }
+    
+    .network-node {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .node-icon {
+        font-size: 20px;
+    }
+    
+    .feature-badge-enhanced {
+        padding: 8px 12px;
+    }
+    
+    .badge-ssl {
+        left: -40px;
+    }
+    
+    .badge-speed {
+        right: -50px;
+    }
+    
+    .badge-uptime {
+        left: -35px;
+    }
+}

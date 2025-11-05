@@ -1,0 +1,51 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Custom Cloud Hosting Icon - StackWeb Brand -->
+  <defs>
+    <linearGradient id="cloudGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#cloudGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Main Cloud -->
+  <path d="M 20 42 C 16 42 14 38 16 35 C 16 31 20 28 24 28 C 24 23 29 20 35 20 C 41 20 46 23 46 28 C 50 28 54 31 54 35 C 56 38 54 42 50 42 Z" 
+        fill="white" stroke="#0774FF" stroke-width="2.5"/>
+  
+  <!-- Server Racks in Cloud -->
+  <rect x="28" y="32" width="6" height="8" rx="1" fill="#0774FF" opacity="0.3"/>
+  <rect x="37" y="32" width="6" height="8" rx="1" fill="#0774FF" opacity="0.5"/>
+  <rect x="46" y="32" width="6" height="8" rx="1" fill="#0774FF" opacity="0.3"/>
+  
+  <!-- Scalability Arrows -->
+  <!-- Up Arrow -->
+  <path d="M 62 30 L 62 20 M 58 24 L 62 20 L 66 24" 
+        stroke="#4CAF50" stroke-width="2.5" fill="none" 
+        stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Down Arrow -->
+  <path d="M 18 30 L 18 20 M 14 26 L 18 30 L 22 26" 
+        stroke="#4CAF50" stroke-width="2.5" fill="none" 
+        stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Data Centers (Bottom) -->
+  <circle cx="25" cy="58" r="6" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="25" cy="58" r="3" fill="#4CAF50"/>
+  
+  <circle cx="40" cy="58" r="6" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="40" cy="58" r="3" fill="#4CAF50"/>
+  
+  <circle cx="55" cy="58" r="6" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="55" cy="58" r="3" fill="#4CAF50"/>
+  
+  <!-- Connection Lines -->
+  <line x1="35" y1="42" x2="25" y2="52" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2" opacity="0.5"/>
+  <line x1="40" y1="42" x2="40" y2="52" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2" opacity="0.5"/>
+  <line x1="45" y1="42" x2="55" y2="52" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2" opacity="0.5"/>
+  
+  <!-- Infinity Symbol (Scalability) -->
+  <path d="M 60 48 C 62 46 64 46 66 48 C 68 50 68 52 66 54 C 64 56 62 56 60 54 C 58 52 58 50 60 48 Z M 60 48 C 58 46 56 46 54 48 C 52 50 52 52 54 54 C 56 56 58 56 60 54" 
+        stroke="#0774FF" stroke-width="1.5" fill="none" opacity="0.5"/>
+</svg>

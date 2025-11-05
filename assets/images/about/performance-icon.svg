@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Lightning bolt for speed -->
+  <path d="M35 8L20 34H32L29 56L44 30H32L35 8Z" fill="#0774FF" stroke="#0774FF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Speed lines -->
+  <path d="M48 16H56" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M50 24H58" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M48 32H56" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M6 32H14" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M8 24H16" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M6 40H14" stroke="#0774FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>

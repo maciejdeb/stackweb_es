@@ -1,0 +1,48 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Eco-Friendly 24/7 Support Icon -->
+  <defs>
+    <linearGradient id="supportEcoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#supportEcoGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Headset -->
+  <!-- Headband -->
+  <path d="M 24 36 C 24 27 31 20 40 20 C 49 20 56 27 56 36" 
+        stroke="#0774FF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Left Ear Cup -->
+  <rect x="20" y="36" width="8" height="16" rx="2" fill="#0774FF"/>
+  <rect x="22" y="38" width="4" height="12" rx="1" fill="white"/>
+  
+  <!-- Right Ear Cup -->
+  <rect x="52" y="36" width="8" height="16" rx="2" fill="#0774FF"/>
+  <rect x="54" y="38" width="4" height="12" rx="1" fill="white"/>
+  
+  <!-- Microphone -->
+  <path d="M 52 44 L 58 48 L 58 54" stroke="#0774FF" stroke-width="2.5" 
+        fill="none" stroke-linecap="round"/>
+  <circle cx="58" cy="56" r="3" fill="#0774FF"/>
+  
+  <!-- 24/7 Green Badge -->
+  <circle cx="40" cy="58" r="12" fill="#4CAF50"/>
+  <text x="32" y="62" font-family="sans-serif" font-size="10" fill="white" font-weight="700">24/7</text>
+  
+  <!-- Eco Leaf -->
+  <path d="M 64 24 Q 68 24 70 28 Q 68 32 64 32 Q 64 28 64 24 Z" fill="#4CAF50"/>
+  <line x1="64" y1="24" x2="64" y2="32" stroke="#2E7D32" stroke-width="1"/>
+  
+  <!-- Heart (Care) -->
+  <path d="M 18 28 Q 18 24 22 24 Q 24 24 24 26 Q 24 24 26 24 Q 30 24 30 28 Q 30 32 24 36 Q 18 32 18 28 Z" 
+        fill="#FFC107" opacity="0.8"/>
+  
+  <!-- Sound Waves -->
+  <path d="M 14 32 C 14 32 12 36 12 40 C 12 44 14 48 14 48" 
+        stroke="#4CAF50" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 66 32 C 66 32 68 36 68 40 C 68 44 66 48 66 48" 
+        stroke="#4CAF50" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+</svg>

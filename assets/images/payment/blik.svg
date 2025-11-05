@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="120" height="48">
+  <!-- BLIK official logo: rectangular with dark background -->
+  <rect width="200" height="80" fill="#2D2D2D" rx="8"/>
+  
+  <!-- White "blik" text -->
+  <text x="30" y="62" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">blik</text>
+  
+  <!-- Red/pink dot above the "i" -->
+  <circle cx="105" cy="20" r="12" fill="#E94B6A"/>
+</svg>

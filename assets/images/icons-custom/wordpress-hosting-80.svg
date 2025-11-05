@@ -1,0 +1,34 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Custom WordPress Hosting Icon - StackWeb Brand -->
+  <defs>
+    <linearGradient id="wpGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#wpGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- WordPress W Symbol (Simplified) -->
+  <circle cx="40" cy="40" r="24" fill="#0774FF" opacity="0.1"/>
+  
+  <!-- W Letter Stylized -->
+  <path d="M 25 32 L 28 48 L 32 35 L 36 48 L 40 32 L 44 48 L 48 35 L 52 48 L 55 32" 
+        stroke="#0774FF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Speed Indicators -->
+  <path d="M 60 25 L 68 25" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 62 30 L 70 30" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 60 35 L 68 35" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Optimization Symbol (Gear) -->
+  <circle cx="58" cy="52" r="6" stroke="#0774FF" stroke-width="2" fill="white"/>
+  <circle cx="58" cy="52" r="3" fill="#0774FF"/>
+  
+  <!-- Small dots around gear -->
+  <circle cx="58" cy="46" r="1.5" fill="#0774FF"/>
+  <circle cx="64" cy="52" r="1.5" fill="#0774FF"/>
+  <circle cx="58" cy="58" r="1.5" fill="#0774FF"/>
+  <circle cx="52" cy="52" r="1.5" fill="#0774FF"/>
+</svg>

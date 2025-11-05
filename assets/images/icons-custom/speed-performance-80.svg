@@ -1,0 +1,45 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Custom Speed/Performance Icon - StackWeb Brand -->
+  <defs>
+    <linearGradient id="speedGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#speedGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Lightning Bolt -->
+  <path d="M 45 15 L 30 40 L 40 40 L 35 65 L 55 35 L 45 35 Z" 
+        fill="#FFC107" stroke="#FF9800" stroke-width="2" stroke-linejoin="round"/>
+  
+  <!-- Speed Lines (Left) -->
+  <line x1="10" y1="25" x2="20" y2="25" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="12" y1="32" x2="22" y2="32" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="10" y1="39" x2="20" y2="39" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Speed Lines (Right) -->
+  <line x1="60" y1="25" x2="70" y2="25" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="58" y1="32" x2="68" y2="32" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="60" y1="39" x2="70" y2="39" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Speedometer Arc -->
+  <path d="M 20 55 A 20 20 0 0 1 60 55" 
+        stroke="#0774FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Speedometer Needle -->
+  <line x1="40" y1="55" x2="52" y2="35" stroke="#d32f2f" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="40" cy="55" r="3" fill="#d32f2f"/>
+  
+  <!-- Speed Indicators -->
+  <line x1="22" y1="53" x2="24" y2="50" stroke="#0774FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="48" x2="32" y2="45" stroke="#0774FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="40" y1="45" x2="40" y2="42" stroke="#0774FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="48" x2="48" y2="45" stroke="#0774FF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="58" y1="53" x2="56" y2="50" stroke="#0774FF" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- "20x" Badge -->
+  <circle cx="60" cy="60" r="10" fill="#4CAF50"/>
+  <text x="52" y="64" font-family="sans-serif" font-size="9" fill="white" font-weight="700">20x</text>
+</svg>

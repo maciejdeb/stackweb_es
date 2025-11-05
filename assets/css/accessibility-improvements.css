@@ -1,0 +1,464 @@
+/**
+ * Accessibility Improvements for StackWeb
+ * Implements WCAG 2.1 Level AA compliance
+ * Addresses Phase 1 Critical Issues
+ */
+
+/* ============================================
+   REDUCED MOTION SUPPORT
+   ============================================ */
+
+/**
+ * Respect user's motion preferences
+ * Disables animations for users who prefer reduced motion
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  /* Disable specific animations */
+  .top-bottom,
+  .bottom-top,
+  .right-left,
+  .left-right,
+  .rotate-animation {
+    animation: none !important;
+  }
+  
+  /* Keep essential transitions but make them instant */
+  button,
+  a,
+  .primary__btn,
+  .card,
+  .pricing-card {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   FOCUS INDICATORS
+   ============================================ */
+
+/**
+ * Enhanced focus indicators for keyboard navigation
+ * Ensures 3:1 contrast ratio (WCAG AA)
+ */
+*:focus {
+  outline: 3px solid #0774FF;
+  outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 3px solid #0774FF;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(7, 116, 255, 0.2);
+}
+
+/* Specific focus styles for interactive elements */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0774FF;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(7, 116, 255, 0.2);
+}
+
+/* ============================================
+   SKIP LINKS
+   ============================================ */
+
+/**
+ * Skip to main content link for keyboard users
+ */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #0774FF;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 10000;
+  border-radius: 0 0 4px 0;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid white;
+  outline-offset: -3px;
+}
+
+/* ============================================
+   SCREEN READER ONLY CONTENT
+   ============================================ */
+
+/**
+ * Visually hidden but accessible to screen readers
+ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:focus,
+.sr-only-focusable:active {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* ============================================
+   COLOR CONTRAST ENHANCEMENTS
+   ============================================ */
+
+/**
+ * Ensure sufficient contrast for text elements
+ * WCAG AA requires 4.5:1 for normal text, 3:1 for large text
+ */
+
+/* Improve contrast for secondary text */
+.rts-section__description,
+.excerpt,
+.description {
+  color: #2D3C58; /* Darker for better contrast */
+}
+
+/* Ensure link contrast */
+a {
+  color: #0774FF;
+  text-decoration-skip-ink: auto;
+}
+
+a:hover,
+a:focus {
+  color: #033AA7;
+  text-decoration: underline;
+}
+
+/* Button contrast */
+.primary__btn {
+  font-weight: 600; /* Improve readability */
+}
+
+/* ============================================
+   TOUCH TARGET SIZES
+   ============================================ */
+
+/**
+ * Ensure minimum 44x44px touch targets (WCAG 2.1 Level AAA)
+ */
+button,
+a.primary__btn,
+.login__link,
+.language-option,
+.currency-option {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile menu items */
+@media (max-width: 991px) {
+  .hostie-desktop-menu li a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* ============================================
+   FORM ACCESSIBILITY
+   ============================================ */
+
+/**
+ * Enhanced form accessibility
+ */
+
+/* Ensure labels are associated with inputs */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2D3C58;
+}
+
+/* Error states with sufficient contrast */
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: #d32f2f;
+  outline-color: #d32f2f;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Success states */
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: #4CAF50;
+}
+
+/* ============================================
+   IMAGE ACCESSIBILITY
+   ============================================ */
+
+/**
+ * Ensure decorative images don't interfere with screen readers
+ */
+img[alt=""],
+img[role="presentation"] {
+  /* Decorative images - no additional styling needed */
+}
+
+/* Ensure images don't break layout */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   TABLE ACCESSIBILITY
+   ============================================ */
+
+/**
+ * Enhanced table accessibility
+ */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  text-align: left;
+  font-weight: 700;
+}
+
+/* Ensure table headers are clearly distinguished */
+thead th {
+  background: #0774FF;
+  color: white;
+  padding: 16px;
+}
+
+/* Zebra striping for better readability */
+tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+/* ============================================
+   LOADING STATES
+   ============================================ */
+
+/**
+ * Accessible loading indicators
+ */
+.loading {
+  position: relative;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 2px solid #0774FF;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spinner 0.6s linear infinite;
+}
+
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading::after {
+    animation: none;
+    border-top-color: #0774FF;
+  }
+}
+
+/* ============================================
+   HIGH CONTRAST MODE SUPPORT
+   ============================================ */
+
+/**
+ * Support for Windows High Contrast Mode
+ */
+@media (prefers-contrast: high) {
+  * {
+    border-color: currentColor !important;
+  }
+  
+  button,
+  .primary__btn {
+    border: 2px solid currentColor;
+  }
+  
+  img {
+    filter: contrast(1.2);
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+/**
+ * Accessible print styles
+ */
+@media print {
+  /* Hide non-essential elements */
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Ensure good contrast */
+  * {
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Show link URLs */
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+}
+
+/* ============================================
+   RESPONSIVE TEXT SIZING
+   ============================================ */
+
+/**
+ * Ensure text remains readable when zoomed
+ */
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Allow text to scale up to 200% without breaking layout */
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   KEYBOARD NAVIGATION ENHANCEMENTS
+   ============================================ */
+
+/**
+ * Improve keyboard navigation experience
+ */
+
+/* Show focus on dropdown menus */
+.hostie-has-dropdown:focus-within .hostie-submenu,
+.hostie-has-dropdown:focus-within .rts-mega-menu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Ensure modals trap focus */
+.modal[aria-hidden="false"] {
+  display: block;
+}
+
+.modal[aria-hidden="true"] {
+  display: none;
+}
+
+/* ============================================
+   ARIA LIVE REGIONS
+   ============================================ */
+
+/**
+ * Styles for dynamic content announcements
+ */
+[aria-live] {
+  position: relative;
+}
+
+[aria-live="assertive"] {
+  /* High priority announcements */
+  font-weight: 600;
+}
+
+[aria-live="polite"] {
+  /* Normal priority announcements */
+}
+
+/* ============================================
+   LANGUAGE DIRECTION SUPPORT
+   ============================================ */
+
+/**
+ * Support for RTL languages (future-proofing)
+ */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .rts-header__logo {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* ============================================
+   REDUCED TRANSPARENCY
+   ============================================ */
+
+/**
+ * Support for users who prefer reduced transparency
+ */
+@media (prefers-reduced-transparency: reduce) {
+  * {
+    backdrop-filter: none !important;
+    background-color: rgba(255, 255, 255, 1) !important;
+  }
+}

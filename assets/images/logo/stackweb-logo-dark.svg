@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <!-- Stack layers -->
+  <rect x="10" y="15" width="30" height="6" fill="#007bff" rx="1"/>
+  <rect x="10" y="23" width="30" height="6" fill="#0056b3" rx="1"/>
+  <rect x="10" y="31" width="30" height="6" fill="#003d82" rx="1"/>
+  
+  <!-- Text: StackWeb -->
+  <text x="48" y="33" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">
+    Stack<tspan fill="#007bff">Web</tspan>
+  </text>
+</svg>

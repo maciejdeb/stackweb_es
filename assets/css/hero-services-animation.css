@@ -1,0 +1,456 @@
+/* Hero Services Animation - Inspired by home.pl and domena.pl */
+
+.hero-services-showcase {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px;
+    padding: 20px 0;
+}
+
+/* Better integration with existing hero section */
+.rts-hero__one .hero-services-showcase {
+    margin-top: 0;
+}
+
+@media (min-width: 992px) {
+    .rts-hero__one .row {
+        align-items: center !important;
+    }
+}
+
+.services-carousel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-card {
+    position: absolute;
+    width: 320px;
+    height: 420px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 24px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    opacity: 0;
+    transform: translateX(100%) scale(0.8);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+
+/* Glassmorphism effect */
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+}
+
+.service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);
+    pointer-events: none;
+}
+
+.service-card.active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    z-index: 3;
+}
+
+.service-card.prev {
+    opacity: 0.3;
+    transform: translateX(-120%) scale(0.85);
+    z-index: 2;
+}
+
+.service-card.next {
+    opacity: 0.3;
+    transform: translateX(120%) scale(0.85);
+    z-index: 2;
+}
+
+.service-icon {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+    animation: float 3s ease-in-out infinite;
+}
+
+.service-icon svg,
+.service-icon img {
+    width: 60px;
+    height: 60px;
+    filter: brightness(0) invert(1);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.service-card h3 {
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.service-card p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Add CTA button to cards */
+.service-card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: auto;
+    backdrop-filter: blur(10px);
+}
+
+.service-card-cta:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    color: white;
+}
+
+.service-card-cta svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+}
+
+.service-card-cta:hover svg {
+    transform: translateX(4px);
+}
+
+.service-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    width: 100%;
+}
+
+.service-features li {
+    color: white;
+    font-size: 14px;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.service-features li:before {
+    content: "✓";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    margin-right: 10px;
+    text-align: center;
+    line-height: 20px;
+    font-weight: bold;
+}
+
+.service-price {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: auto;
+}
+
+.service-price strong {
+    display: block;
+    font-size: 32px;
+    color: white;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+/* Service-specific gradients */
+.service-card.hosting {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.service-card.wordpress {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.service-card.vps {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.service-card.email {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.service-card.domain {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.service-card.ssl {
+    background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+/* Navigation dots with progress */
+.services-nav {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 12px 20px;
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+}
+
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+}
+
+.nav-dot.active {
+    background: white;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.nav-dot.active::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}
+
+.nav-dot:hover {
+    background: rgba(255, 255, 255, 0.6);
+    transform: scale(1.1);
+}
+
+/* Navigation arrows for desktop */
+.services-nav-arrows {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+    z-index: 10;
+    padding: 0 20px;
+}
+
+.nav-arrow {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: all;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-arrow:hover {
+    background: white;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.nav-arrow svg {
+    width: 24px;
+    height: 24px;
+    color: #667eea;
+}
+
+@media (max-width: 768px) {
+    .services-nav-arrows {
+        display: none;
+    }
+}
+
+/* Floating background elements */
+.hero-bg-elements {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.05;
+}
+
+.bg-circle-1 {
+    width: 300px;
+    height: 300px;
+    background: #667eea;
+    top: -50px;
+    right: -50px;
+    animation: float-slow 8s ease-in-out infinite;
+}
+
+.bg-circle-2 {
+    width: 200px;
+    height: 200px;
+    background: #f5576c;
+    bottom: -30px;
+    left: -30px;
+    animation: float-slow 6s ease-in-out infinite reverse;
+}
+
+.bg-circle-3 {
+    width: 150px;
+    height: 150px;
+    background: #4facfe;
+    top: 50%;
+    left: 10%;
+    animation: float-slow 7s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(20px, -20px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-services-showcase {
+        height: 450px;
+    }
+    
+    .service-card {
+        width: 280px;
+        height: 380px;
+        padding: 30px 20px;
+    }
+    
+    .service-card.prev,
+    .service-card.next {
+        display: none;
+    }
+    
+    .service-card h3 {
+        font-size: 24px;
+    }
+    
+    .service-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .service-icon svg,
+    .service-icon img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* Pause animation on hover */
+.hero-services-showcase:hover .service-card {
+    animation-play-state: paused;
+}
+
+/* Loading animation */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.service-card {
+    animation: slideInRight 0.6s ease-out;
+}

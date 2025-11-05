@@ -1,0 +1,14 @@
+{
+    "name": "hrd/hrd-api",
+    "license": "propietary",
+    "type": "library",
+    "description": "HRD Api",
+    "require": {
+        "php": "^7.0 || ^8.0",
+        "ext-dom": "*",
+        "ext-intl": "*"
+    },
+    "autoload": {
+        "psr-4": { "HRDBase\\Api\\": "src" }
+    }
+}

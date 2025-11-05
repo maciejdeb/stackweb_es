@@ -1,0 +1,232 @@
+/* Legal Policy Pages Styles */
+
+.policy-content {
+    padding: 80px 0;
+    background: #f8f9fa;
+    min-height: 60vh;
+}
+
+.policy-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.policy-wrapper h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.policy-wrapper .last-updated {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.policy-wrapper h2 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #2a2a2a;
+    font-weight: 600;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 10px;
+}
+
+.policy-wrapper h3 {
+    font-size: 1.3rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #3a3a3a;
+    font-weight: 600;
+}
+
+.policy-wrapper h4 {
+    font-size: 1.1rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #4a4a4a;
+    font-weight: 600;
+}
+
+.policy-wrapper p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #444;
+    font-size: 1rem;
+}
+
+.policy-wrapper ul, .policy-wrapper ol {
+    margin-bottom: 20px;
+    padding-left: 30px;
+}
+
+.policy-wrapper li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.policy-wrapper ul li {
+    list-style-type: disc;
+}
+
+.policy-wrapper ol li {
+    list-style-type: decimal;
+}
+
+.policy-wrapper strong {
+    font-weight: 600;
+    color: #2a2a2a;
+}
+
+.policy-wrapper a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.policy-wrapper a:hover {
+    color: #0052a3;
+}
+
+.policy-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.95rem;
+}
+
+.policy-wrapper table th,
+.policy-wrapper table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.policy-wrapper table th {
+    background: #f5f5f5;
+    font-weight: 600;
+    color: #2a2a2a;
+}
+
+.policy-wrapper table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.policy-wrapper .contact-box {
+    background: #f0f7ff;
+    padding: 20px;
+    border-left: 4px solid #0066cc;
+    margin: 30px 0;
+    border-radius: 4px;
+}
+
+.policy-wrapper .contact-box h3 {
+    margin-top: 0;
+    color: #0066cc;
+}
+
+.policy-wrapper .info-box {
+    background: #fff9e6;
+    padding: 20px;
+    border-left: 4px solid #ffc107;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.policy-wrapper .warning-box {
+    background: #fff3f3;
+    padding: 20px;
+    border-left: 4px solid #dc3545;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.policy-wrapper .toc {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 4px;
+    margin: 30px 0;
+}
+
+.policy-wrapper .toc h2 {
+    margin-top: 0;
+    font-size: 1.3rem;
+    border-bottom: none;
+}
+
+.policy-wrapper .toc ul {
+    margin-bottom: 0;
+}
+
+.policy-wrapper .toc a {
+    text-decoration: none;
+}
+
+.policy-wrapper .toc a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .policy-content {
+        padding: 40px 0;
+    }
+    
+    .policy-wrapper {
+        padding: 20px;
+        margin: 0 15px;
+    }
+    
+    .policy-wrapper h1 {
+        font-size: 2rem;
+    }
+    
+    .policy-wrapper h2 {
+        font-size: 1.5rem;
+    }
+    
+    .policy-wrapper h3 {
+        font-size: 1.2rem;
+    }
+    
+    .policy-wrapper table {
+        font-size: 0.85rem;
+    }
+    
+    .policy-wrapper table th,
+    .policy-wrapper table td {
+        padding: 8px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .policy-content {
+        background: #fff;
+        padding: 0;
+    }
+    
+    .policy-wrapper {
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    .policy-wrapper a {
+        color: #000;
+        text-decoration: none;
+    }
+    
+    .policy-wrapper a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: #666;
+    }
+}

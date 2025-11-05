@@ -1,0 +1,402 @@
+/**
+ * StackWeb Enhanced UX Components
+ * Professional loading states, progress indicators, and toast notifications
+ */
+
+/* ===================================
+   SCROLL PROGRESS INDICATOR
+   =================================== */
+.scroll-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #0774FF 0%, #4CAF50 100%);
+    z-index: 9999;
+    transition: width 0.1s ease-out;
+    box-shadow: 0 0 10px rgba(7, 116, 255, 0.5);
+}
+
+/* ===================================
+   BUTTON LOADING STATES
+   =================================== */
+.btn-loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: btn-spinner 0.6s linear infinite;
+}
+
+@keyframes btn-spinner {
+    to { transform: rotate(360deg); }
+}
+
+.btn-success-state {
+    background: #4CAF50 !important;
+    border-color: #4CAF50 !important;
+}
+
+.btn-success-state::before {
+    content: '✓';
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+/* ===================================
+   TOAST NOTIFICATIONS
+   =================================== */
+.toast-container {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    pointer-events: none;
+}
+
+.toast {
+    min-width: 300px;
+    max-width: 400px;
+    padding: 16px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    pointer-events: all;
+    transform: translateX(450px);
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.toast.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast.hide {
+    transform: translateX(450px);
+    opacity: 0;
+}
+
+.toast-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.toast-success .toast-icon {
+    background: #E8F5E9;
+    color: #4CAF50;
+}
+
+.toast-error .toast-icon {
+    background: #FFEBEE;
+    color: #F44336;
+}
+
+.toast-info .toast-icon {
+    background: #E3F2FD;
+    color: #0774FF;
+}
+
+.toast-warning .toast-icon {
+    background: #FFF3E0;
+    color: #FFC107;
+}
+
+.toast-content {
+    flex: 1;
+}
+
+.toast-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.toast-message {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.toast-close {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.toast-close:hover {
+    color: #333;
+}
+
+/* ===================================
+   ENHANCED FORM INPUTS
+   =================================== */
+.form-input-enhanced {
+    position: relative;
+}
+
+.form-input-enhanced input {
+    transition: all 0.3s ease;
+}
+
+.form-input-enhanced input:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(7, 116, 255, 0.15);
+}
+
+.form-input-enhanced.has-error input {
+    border-color: #F44336;
+    animation: shake 0.4s;
+}
+
+.form-input-enhanced.has-success input {
+    border-color: #4CAF50;
+}
+
+.form-feedback {
+    position: absolute;
+    bottom: -22px;
+    left: 0;
+    font-size: 12px;
+    color: #F44336;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: all 0.3s;
+}
+
+.form-input-enhanced.has-error .form-feedback {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* ===================================
+   LOADING SKELETON
+   =================================== */
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s ease-in-out infinite;
+    border-radius: 4px;
+}
+
+@keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.skeleton-text {
+    height: 16px;
+    margin-bottom: 8px;
+}
+
+.skeleton-title {
+    height: 24px;
+    width: 60%;
+    margin-bottom: 12px;
+}
+
+.skeleton-button {
+    height: 44px;
+    width: 120px;
+}
+
+/* ===================================
+   COPY TO CLIPBOARD FEEDBACK
+   =================================== */
+.copy-feedback {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: #333;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+}
+
+.copy-feedback.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.copy-feedback::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid #333;
+}
+
+/* ===================================
+   ENHANCED TOOLTIPS
+   =================================== */
+.tooltip-enhanced {
+    position: relative;
+    cursor: help;
+}
+
+.tooltip-enhanced::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%) translateY(5px);
+    background: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+    z-index: 1000;
+}
+
+.tooltip-enhanced::after {
+    content: '';
+    position: absolute;
+    bottom: calc(100% + 2px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #333;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip-enhanced:hover::before,
+.tooltip-enhanced:hover::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* ===================================
+   PULSE ANIMATION FOR ATTENTION
+   =================================== */
+.pulse-attention {
+    animation: pulse-attention 2s ease-in-out infinite;
+}
+
+@keyframes pulse-attention {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(7, 116, 255, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(7, 116, 255, 0);
+    }
+}
+
+/* ===================================
+   SMOOTH REVEAL ANIMATIONS
+   =================================== */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.reveal-on-scroll.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===================================
+   MOBILE RESPONSIVENESS
+   =================================== */
+@media (max-width: 768px) {
+    .toast-container {
+        right: 10px;
+        left: 10px;
+        top: 70px;
+    }
+    
+    .toast {
+        min-width: auto;
+        max-width: none;
+    }
+    
+    .scroll-progress-bar {
+        height: 2px;
+    }
+}
+
+/* ===================================
+   ACCESSIBILITY
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+    .toast,
+    .btn-loading::after,
+    .skeleton,
+    .pulse-attention,
+    .reveal-on-scroll {
+        animation: none !important;
+        transition: none !important;
+    }
+    
+    .scroll-progress-bar {
+        transition: none;
+    }
+}
+
+/* Focus visible for keyboard navigation */
+.toast-close:focus-visible,
+button:focus-visible {
+    outline: 2px solid #0774FF;
+    outline-offset: 2px;
+}

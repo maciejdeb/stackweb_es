@@ -1,0 +1,165 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Custom UK Hosting Infrastructure Hero - StackWeb Brand -->
+  <defs>
+    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="serverGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f4ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background Elements -->
+  <circle cx="500" cy="100" r="120" fill="#0774FF" opacity="0.05"/>
+  <circle cx="100" cy="400" r="100" fill="#4CAF50" opacity="0.05"/>
+  
+  <!-- UK Map Outline (Simplified) -->
+  <g opacity="0.1">
+    <path d="M 450 180 L 470 160 L 490 170 L 500 190 L 490 220 L 470 240 L 450 250 L 430 240 L 420 220 L 430 200 Z" 
+          fill="#0774FF"/>
+  </g>
+  
+  <!-- Main Server Rack (Center) -->
+  <g id="mainServer">
+    <!-- Server Cabinet -->
+    <rect x="220" y="150" width="160" height="280" rx="8" fill="url(#serverGradient)" 
+          stroke="#0774FF" stroke-width="3"/>
+    
+    <!-- Server Units -->
+    <rect x="235" y="170" width="130" height="35" rx="4" fill="white" stroke="#0774FF" stroke-width="2"/>
+    <rect x="235" y="215" width="130" height="35" rx="4" fill="white" stroke="#0774FF" stroke-width="2"/>
+    <rect x="235" y="260" width="130" height="35" rx="4" fill="white" stroke="#0774FF" stroke-width="2"/>
+    <rect x="235" y="305" width="130" height="35" rx="4" fill="white" stroke="#0774FF" stroke-width="2"/>
+    <rect x="235" y="350" width="130" height="35" rx="4" fill="white" stroke="#0774FF" stroke-width="2"/>
+    
+    <!-- Status Lights -->
+    <circle cx="245" cy="187" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="255" cy="187" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="265" cy="187" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    
+    <circle cx="245" cy="232" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="255" cy="232" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="265" cy="232" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    
+    <circle cx="245" cy="277" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="255" cy="277" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="265" cy="277" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    
+    <circle cx="245" cy="322" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="255" cy="322" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="265" cy="322" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    
+    <circle cx="245" cy="367" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="255" cy="367" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    <circle cx="265" cy="367" r="4" fill="#4CAF50" filter="url(#glow)"/>
+    
+    <!-- Data Lines -->
+    <line x1="280" y1="185" x2="350" y2="185" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+    <line x1="280" y1="190" x2="345" y2="190" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+    
+    <line x1="280" y1="230" x2="350" y2="230" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+    <line x1="280" y1="235" x2="345" y2="235" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+    
+    <line x1="280" y1="275" x2="350" y2="275" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+    <line x1="280" y1="280" x2="345" y2="280" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+  </g>
+  
+  <!-- Network Connections -->
+  <!-- Left Side Connections -->
+  <g id="leftConnections">
+    <!-- Cloud Storage -->
+    <circle cx="100" cy="200" r="50" fill="white" stroke="#0774FF" stroke-width="2.5"/>
+    <path d="M 80 195 C 76 195 74 191 76 188 C 76 185 79 183 82 183 C 82 179 86 177 90 177 C 94 177 98 179 98 183 C 101 183 104 185 104 188 C 106 191 104 195 100 195 Z" 
+          fill="#0774FF" opacity="0.2"/>
+    <text x="82" y="215" font-family="sans-serif" font-size="12" fill="#0774FF" font-weight="600">Cloud</text>
+    
+    <!-- Connection Line -->
+    <path d="M 150 200 L 220 250" stroke="#0774FF" stroke-width="2.5" stroke-dasharray="5,5" opacity="0.5"/>
+    
+    <!-- Security Shield -->
+    <circle cx="100" cy="320" r="50" fill="white" stroke="#4CAF50" stroke-width="2.5"/>
+    <path d="M 100 295 L 115 302 L 115 318 C 115 328 100 336 100 336 C 100 336 85 328 85 318 L 85 302 Z" 
+          fill="#4CAF50" opacity="0.2" stroke="#4CAF50" stroke-width="2"/>
+    <text x="82" y="340" font-family="sans-serif" font-size="12" fill="#4CAF50" font-weight="600">Secure</text>
+    
+    <!-- Connection Line -->
+    <path d="M 150 320 L 220 300" stroke="#4CAF50" stroke-width="2.5" stroke-dasharray="5,5" opacity="0.5"/>
+  </g>
+  
+  <!-- Right Side Connections -->
+  <g id="rightConnections">
+    <!-- Speed Indicator -->
+    <circle cx="500" cy="200" r="50" fill="white" stroke="#FFC107" stroke-width="2.5"/>
+    <path d="M 485 210 L 500 195 L 515 210" stroke="#FFC107" stroke-width="3" fill="none" 
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 490 205 L 500 195 L 510 205" stroke="#FFC107" stroke-width="3" fill="none" 
+          stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <text x="478" y="225" font-family="sans-serif" font-size="12" fill="#FFC107" font-weight="600">NVMe</text>
+    
+    <!-- Connection Line -->
+    <path d="M 450 200 L 380 250" stroke="#FFC107" stroke-width="2.5" stroke-dasharray="5,5" opacity="0.5"/>
+    
+    <!-- 24/7 Support -->
+    <circle cx="500" cy="320" r="50" fill="white" stroke="#0774FF" stroke-width="2.5"/>
+    <circle cx="500" cy="320" r="30" fill="#0774FF" opacity="0.1"/>
+    <text x="482" y="325" font-family="sans-serif" font-size="16" fill="#0774FF" font-weight="700">24/7</text>
+    <text x="478" y="340" font-family="sans-serif" font-size="10" fill="#0774FF" font-weight="600">Support</text>
+    
+    <!-- Connection Line -->
+    <path d="M 450 320 L 380 300" stroke="#0774FF" stroke-width="2.5" stroke-dasharray="5,5" opacity="0.5"/>
+  </g>
+  
+  <!-- Data Flow Particles (Animated) -->
+  <g id="dataFlow" opacity="0.6">
+    <circle cx="180" cy="220" r="3" fill="#0774FF">
+      <animate attributeName="cx" from="150" to="220" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0" to="1" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="220" r="3" fill="#FFC107">
+      <animate attributeName="cx" from="450" to="380" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0" to="1" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="180" cy="310" r="3" fill="#4CAF50">
+      <animate attributeName="cx" from="150" to="220" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- UK Flag Badge -->
+  <g id="ukBadge">
+    <circle cx="300" cy="80" r="40" fill="white" stroke="#0774FF" stroke-width="3"/>
+    <rect x="280" y="70" width="40" height="20" fill="#0774FF" opacity="0.2" rx="2"/>
+    <text x="285" y="83" font-family="sans-serif" font-size="14" fill="#0774FF" font-weight="700">UK</text>
+    <text x="272" y="110" font-family="sans-serif" font-size="10" fill="#0774FF" font-weight="600">Hosted</text>
+  </g>
+  
+  <!-- Performance Metrics -->
+  <g id="metrics">
+    <!-- 99.9% Uptime -->
+    <rect x="40" y="50" width="120" height="40" rx="8" fill="white" stroke="#4CAF50" stroke-width="2"/>
+    <text x="55" y="70" font-family="sans-serif" font-size="16" fill="#4CAF50" font-weight="700">99.9%</text>
+    <text x="55" y="85" font-family="sans-serif" font-size="10" fill="#2D3C58" font-weight="600">Uptime</text>
+    
+    <!-- Free SSL -->
+    <rect x="440" y="50" width="120" height="40" rx="8" fill="white" stroke="#4CAF50" stroke-width="2"/>
+    <text x="465" y="70" font-family="sans-serif" font-size="16" fill="#4CAF50" font-weight="700">FREE</text>
+    <text x="470" y="85" font-family="sans-serif" font-size="10" fill="#2D3C58" font-weight="600">SSL</text>
+  </g>
+  
+  <!-- Bottom Network Line -->
+  <line x1="50" y1="450" x2="550" y2="450" stroke="#0774FF" stroke-width="2" opacity="0.2"/>
+  <circle cx="150" cy="450" r="5" fill="#4CAF50"/>
+  <circle cx="300" cy="450" r="5" fill="#4CAF50"/>
+  <circle cx="450" cy="450" r="5" fill="#4CAF50"/>
+</svg>

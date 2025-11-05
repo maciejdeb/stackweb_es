@@ -1,0 +1,745 @@
+/* ========================================
+   StackWeb Micro-Interactions
+   Enhanced hover states, clicks, and feedback
+   ======================================== */
+
+/* ==========================================
+   1. ENHANCED BUTTON INTERACTIONS
+   ========================================== */
+
+/* Primary Button - Enhanced */
+.primary__btn,
+.stackweb-btn-primary {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+}
+
+.primary__btn:hover,
+.stackweb-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(7, 116, 255, 0.3);
+}
+
+.primary__btn:active,
+.stackweb-btn-primary:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 4px 12px rgba(7, 116, 255, 0.2);
+}
+
+/* Ripple effect on click */
+.primary__btn::after,
+.stackweb-btn-primary::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.primary__btn:active::after,
+.stackweb-btn-primary:active::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Secondary Button */
+.secondary__btn,
+.stackweb-btn-secondary {
+    position: relative;
+    transition: all 0.3s ease;
+    border: 2px solid currentColor;
+}
+
+.secondary__btn:hover,
+.stackweb-btn-secondary:hover {
+    background: rgba(7, 116, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.secondary__btn::before,
+.stackweb-btn-secondary::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    background: rgba(7, 116, 255, 0.1);
+    transition: width 0.3s ease;
+    z-index: -1;
+}
+
+.secondary__btn:hover::before,
+.stackweb-btn-secondary:hover::before {
+    width: 100%;
+}
+
+/* ==========================================
+   2. PRICING CARD INTERACTIONS
+   ========================================== */
+
+/* Enhanced Pricing Card */
+.rts-pricing__single,
+.stackweb-pricing-card {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.rts-pricing__single:hover,
+.stackweb-pricing-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 24px 64px rgba(7, 116, 255, 0.2);
+    z-index: 10;
+}
+
+/* Glow effect on hover */
+.rts-pricing__single::before,
+.stackweb-pricing-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #0774FF, #2D86FF, #0774FF);
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+    background-size: 200% 200%;
+    animation: stackweb-gradient-rotate 3s linear infinite;
+}
+
+.rts-pricing__single:hover::before,
+.stackweb-pricing-card:hover::before {
+    opacity: 0.3;
+}
+
+@keyframes stackweb-gradient-rotate {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Price pulse on hover */
+.rts-pricing__single:hover .price,
+.stackweb-pricing-card:hover .price {
+    animation: stackweb-price-pulse 0.6s ease;
+}
+
+@keyframes stackweb-price-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Featured badge animation */
+.pricing-badge,
+.featured-badge {
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-badge::after,
+.featured-badge::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.rts-pricing__single:hover .pricing-badge::after,
+.stackweb-pricing-card:hover .featured-badge::after {
+    left: 100%;
+}
+
+/* ==========================================
+   3. FEATURE ICON INTERACTIONS
+   ========================================== */
+
+/* Enhanced Icon Hover */
+.rts-service__single--icon,
+.stackweb-feature-icon,
+.feature-icon {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: inline-block;
+}
+
+.rts-service__single--icon:hover,
+.stackweb-feature-icon:hover,
+.feature-icon:hover {
+    transform: translateY(-8px) rotate(5deg) scale(1.1);
+}
+
+/* Icon glow on hover */
+.rts-service__single--icon::after,
+.stackweb-feature-icon::after,
+.feature-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(7, 116, 255, 0.3) 0%, transparent 70%);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.3s ease;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.rts-service__single--icon:hover::after,
+.stackweb-feature-icon:hover::after,
+.feature-icon:hover::after {
+    transform: translate(-50%, -50%) scale(1.5);
+}
+
+/* Icon shake on click */
+@keyframes stackweb-icon-shake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+.rts-service__single--icon:active,
+.stackweb-feature-icon:active,
+.feature-icon:active {
+    animation: stackweb-icon-shake 0.4s ease;
+}
+
+/* ==========================================
+   4. LINK INTERACTIONS
+   ========================================== */
+
+/* IMPORTANT: Disable ALL pseudo-elements for navigation first */
+header a::before,
+header a::after,
+.rts-header a::before,
+.rts-header a::after,
+nav a::before,
+nav a::after,
+.hostie-menu a::before,
+.hostie-menu a::after,
+.hostie-desktop-menu a::before,
+.hostie-desktop-menu a::after,
+.rts-mega-menu a::before,
+.rts-mega-menu a::after,
+.hostie-submenu a::before,
+.hostie-submenu a::after,
+.mega-menu-item a::before,
+.mega-menu-item a::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Enhanced Links - ONLY for content area links */
+main a:not(.primary__btn):not(.secondary__btn),
+article a:not(.primary__btn):not(.secondary__btn),
+.content a:not(.primary__btn):not(.secondary__btn),
+footer a:not(.primary__btn):not(.secondary__btn) {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Underline animation - ONLY for content links */
+main a:not(.primary__btn):not(.secondary__btn)::after,
+article a:not(.primary__btn):not(.secondary__btn)::after,
+.content a:not(.primary__btn):not(.secondary__btn)::after,
+footer a:not(.primary__btn):not(.secondary__btn)::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: currentColor;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+main a:not(.primary__btn):not(.secondary__btn):hover::after,
+article a:not(.primary__btn):not(.secondary__btn):hover::after,
+.content a:not(.primary__btn):not(.secondary__btn):hover::after,
+footer a:not(.primary__btn):not(.secondary__btn):hover::after {
+    width: 100%;
+}
+
+/* Mega menu and submenu links - with animated arrow */
+.rts-mega-menu a,
+.hostie-submenu a,
+.mega-menu-item a {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding-right: 25px;
+}
+
+/* Animated arrow on hover */
+.rts-mega-menu a::after,
+.hostie-submenu a::after,
+.mega-menu-item a::after {
+    content: '→';
+    position: absolute;
+    right: 5px;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #0774FF;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.rts-mega-menu a:hover,
+.hostie-submenu a:hover,
+.mega-menu-item a:hover {
+    transform: translateX(5px);
+    color: #0774FF;
+    background: rgba(7, 116, 255, 0.05);
+    padding-left: 15px;
+    border-radius: 6px;
+}
+
+.rts-mega-menu a:hover::after,
+.hostie-submenu a:hover::after,
+.mega-menu-item a:hover::after {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Top-level menu items - clean hover effects */
+.hostie-desktop-menu > li > a {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Bottom border on hover */
+.hostie-desktop-menu > li > a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #0774FF, #2D86FF);
+    transform: translateX(-50%);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+    box-shadow: 0 2px 8px rgba(7, 116, 255, 0.3);
+}
+
+.hostie-desktop-menu > li > a:hover::after {
+    width: 70%;
+}
+
+/* Add subtle scale effect to top menu items */
+.hostie-desktop-menu > li > a:hover {
+    transform: translateY(-2px);
+    color: #0774FF;
+}
+
+
+
+/* ==========================================
+   5. FORM INTERACTIONS
+   ========================================== */
+
+/* Input Focus Effects */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+textarea,
+select {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(7, 116, 255, 0.15);
+    border-color: #0774FF;
+}
+
+/* Label float animation */
+.form-group {
+    position: relative;
+}
+
+.form-group label {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+    transform: translateY(-25px) scale(0.85);
+    color: #0774FF;
+}
+
+/* Checkbox/Radio Interactions */
+input[type="checkbox"],
+input[type="radio"] {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+input[type="checkbox"]:hover,
+input[type="radio"]:hover {
+    transform: scale(1.1);
+}
+
+input[type="checkbox"]:active,
+input[type="radio"]:active {
+    transform: scale(0.95);
+}
+
+/* ==========================================
+   6. IMAGE INTERACTIONS
+   ========================================== */
+
+/* Image Zoom on Hover */
+.stackweb-img-zoom {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.stackweb-img-zoom img {
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    display: block;
+    width: 100%;
+}
+
+.stackweb-img-zoom:hover img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* Image Overlay on Hover */
+.stackweb-img-overlay {
+    position: relative;
+    overflow: hidden;
+}
+
+.stackweb-img-overlay::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(7, 116, 255, 0.8), rgba(45, 134, 255, 0.8));
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.stackweb-img-overlay:hover::after {
+    opacity: 1;
+}
+
+/* ==========================================
+   7. CARD INTERACTIONS
+   ========================================== */
+
+/* Service Card */
+.rts-service__single {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.rts-service__single:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+}
+
+/* Card border animation */
+.rts-service__single::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid #0774FF;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.rts-service__single:hover::before {
+    opacity: 1;
+}
+
+/* ==========================================
+   8. TOOLTIP INTERACTIONS
+   ========================================== */
+
+/* Tooltip */
+[data-tooltip] {
+    position: relative;
+    cursor: help;
+}
+
+[data-tooltip]::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    padding: 8px 12px;
+    background: #2D3C58;
+    color: white;
+    font-size: 14px;
+    white-space: nowrap;
+    border-radius: 6px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1000;
+}
+
+[data-tooltip]::after {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: #2D3C58;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-tooltip]:hover::before {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-12px);
+}
+
+[data-tooltip]:hover::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-6px);
+}
+
+/* ==========================================
+   9. BADGE INTERACTIONS
+   ========================================== */
+
+/* Badge Pulse */
+.badge,
+.stackweb-badge {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.badge:hover,
+.stackweb-badge:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(7, 116, 255, 0.3);
+}
+
+/* Badge with notification dot */
+.badge-notification {
+    position: relative;
+}
+
+.badge-notification::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 10px;
+    height: 10px;
+    background: #FF0003;
+    border-radius: 50%;
+    border: 2px solid white;
+    animation: stackweb-notification-pulse 2s infinite;
+}
+
+@keyframes stackweb-notification-pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.8;
+    }
+}
+
+/* ==========================================
+   10. SCROLL PROGRESS INDICATOR
+   ========================================== */
+
+.stackweb-scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #0774FF, #2D86FF);
+    z-index: 9999;
+    transition: width 0.1s ease;
+    box-shadow: 0 2px 8px rgba(7, 116, 255, 0.5);
+}
+
+/* ==========================================
+   11. LOADING STATES
+   ========================================== */
+
+/* Button Loading State */
+.btn-loading {
+    position: relative;
+    pointer-events: none;
+    color: transparent !important;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: stackweb-spin 0.6s linear infinite;
+}
+
+@keyframes stackweb-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ==========================================
+   12. CLICK FEEDBACK
+   ========================================== */
+
+/* Click ripple effect */
+.stackweb-ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.stackweb-ripple-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    transform: scale(0);
+    animation: stackweb-ripple-animation 0.6s ease-out;
+    pointer-events: none;
+}
+
+@keyframes stackweb-ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   13. TOGGLE SWITCHES
+   ========================================== */
+
+.stackweb-toggle {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+}
+
+.stackweb-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.stackweb-toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 26px;
+}
+
+.stackweb-toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.stackweb-toggle input:checked + .stackweb-toggle-slider {
+    background-color: #0774FF;
+}
+
+.stackweb-toggle input:checked + .stackweb-toggle-slider:before {
+    transform: translateX(24px);
+}
+
+.stackweb-toggle:hover .stackweb-toggle-slider {
+    box-shadow: 0 0 8px rgba(7, 116, 255, 0.5);
+}
+
+/* ==========================================
+   14. PERFORMANCE OPTIMIZATIONS
+   ========================================== */
+
+/* GPU Acceleration */
+.primary__btn,
+.stackweb-pricing-card,
+.stackweb-feature-icon,
+.rts-service__single {
+    will-change: transform;
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+/* ==========================================
+   15. MOBILE OPTIMIZATIONS
+   ========================================== */
+
+@media (max-width: 768px) {
+    /* Reduce hover effects on mobile */
+    .rts-pricing__single:hover,
+    .stackweb-pricing-card:hover {
+        transform: translateY(-6px) scale(1.01);
+    }
+    
+    .rts-service__single:hover {
+        transform: translateY(-4px);
+    }
+    
+    /* Larger touch targets */
+    .primary__btn,
+    .secondary__btn {
+        min-height: 48px;
+        min-width: 48px;
+    }
+}

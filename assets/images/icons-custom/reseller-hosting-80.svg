@@ -1,0 +1,46 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Custom Reseller Hosting Icon - StackWeb Brand -->
+  <defs>
+    <linearGradient id="resellerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0774FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#033AA7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="40" cy="40" r="36" stroke="url(#resellerGradient)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Main Server (Center) -->
+  <rect x="28" y="28" width="24" height="24" rx="2" stroke="#0774FF" stroke-width="2.5" fill="white"/>
+  <circle cx="34" cy="34" r="2" fill="#4CAF50"/>
+  <circle cx="40" cy="34" r="2" fill="#4CAF50"/>
+  <circle cx="46" cy="34" r="2" fill="#4CAF50"/>
+  <line x1="32" y1="40" x2="48" y2="40" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+  <line x1="32" y1="44" x2="46" y2="44" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+  <line x1="32" y1="48" x2="48" y2="48" stroke="#0774FF" stroke-width="1.5" opacity="0.3"/>
+  
+  <!-- Client Nodes (Connected) -->
+  <!-- Top Left Client -->
+  <circle cx="16" cy="16" r="8" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="16" cy="16" r="4" fill="#0774FF" opacity="0.3"/>
+  <line x1="22" y1="22" x2="28" y2="28" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2"/>
+  
+  <!-- Top Right Client -->
+  <circle cx="64" cy="16" r="8" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="64" cy="16" r="4" fill="#0774FF" opacity="0.3"/>
+  <line x1="58" y1="22" x2="52" y2="28" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2"/>
+  
+  <!-- Bottom Left Client -->
+  <circle cx="16" cy="64" r="8" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="16" cy="64" r="4" fill="#0774FF" opacity="0.3"/>
+  <line x1="22" y1="58" x2="28" y2="52" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2"/>
+  
+  <!-- Bottom Right Client -->
+  <circle cx="64" cy="64" r="8" fill="white" stroke="#0774FF" stroke-width="2"/>
+  <circle cx="64" cy="64" r="4" fill="#0774FF" opacity="0.3"/>
+  <line x1="58" y1="58" x2="52" y2="52" stroke="#0774FF" stroke-width="2" stroke-dasharray="2,2"/>
+  
+  <!-- White Label Badge -->
+  <rect x="32" y="56" width="16" height="8" rx="1" fill="#FFC107"/>
+  <text x="34" y="62" font-family="sans-serif" font-size="6" fill="white" font-weight="700">WL</text>
+</svg>

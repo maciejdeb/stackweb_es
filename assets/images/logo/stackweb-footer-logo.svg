@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" width="180" height="60">
+  <!-- Stack layers with glow effect -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect x="8" y="18" width="35" height="7" fill="#007bff" rx="1.5" filter="url(#glow)"/>
+  <rect x="8" y="27" width="35" height="7" fill="#0056b3" rx="1.5" filter="url(#glow)"/>
+  <rect x="8" y="36" width="35" height="7" fill="#003d82" rx="1.5" filter="url(#glow)"/>
+  
+  <!-- Text -->
+  <text x="50" y="38" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">
+    Stack<tspan fill="#007bff">Web</tspan>
+  </text>
+</svg>

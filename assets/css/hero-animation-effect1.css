@@ -1,0 +1,430 @@
+/* Hero Server Stack Animation */
+.hero-server-stack {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Server Layers */
+.hero-server-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 380px;
+    height: 90px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.85) 100%);
+    border: 2px solid rgba(7, 116, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(7, 116, 255, 0.15);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.hero-server-layer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent 0%, rgba(7, 116, 255, 0.1) 50%, transparent 100%);
+    animation: heroShimmer 4s ease-in-out infinite;
+}
+
+@keyframes heroShimmer {
+    0% {
+        left: -100%;
+    }
+    50%,
+    100% {
+        left: 100%;
+    }
+}
+
+.hero-server-layer-1 {
+    top: 60px;
+    animation: heroFloat1 5s ease-in-out infinite;
+    z-index: 3;
+}
+
+.hero-server-layer-2 {
+    top: 180px;
+    animation: heroFloat2 5s ease-in-out infinite 0.7s;
+    z-index: 2;
+}
+
+.hero-server-layer-3 {
+    top: 300px;
+    animation: heroFloat3 5s ease-in-out infinite 1.4s;
+    z-index: 1;
+}
+
+@keyframes heroFloat1 {
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-20px);
+    }
+}
+
+@keyframes heroFloat2 {
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-25px);
+    }
+}
+
+@keyframes heroFloat3 {
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-15px);
+    }
+}
+
+/* Server Content */
+.hero-server-content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+}
+
+/* Server Bars */
+.hero-server-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hero-server-bar {
+    width: 70px;
+    height: 4px;
+    background: rgba(7, 116, 255, 0.2);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.hero-server-bar.hero-bar-active {
+    background: linear-gradient(90deg, #0774FF 0%, #4CAF50 100%);
+    animation: heroPulseBar 2s ease-in-out infinite;
+    box-shadow: 0 0 10px rgba(7, 116, 255, 0.3);
+}
+
+@keyframes heroPulseBar {
+    0%,
+    100% {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scaleX(0.95);
+    }
+}
+
+/* Server Label */
+.hero-server-label {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: 600;
+    color: #0774FF;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Status Dots */
+.hero-status-dots {
+    display: flex;
+    gap: 8px;
+}
+
+.hero-status-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    animation: heroStatusBlink 2s ease-in-out infinite;
+}
+
+.hero-status-dot.hero-dot-green {
+    background: #4CAF50;
+    box-shadow: 0 0 12px rgba(76, 175, 80, 0.6);
+}
+
+.hero-status-dot.hero-dot-blue {
+    background: #2196F3;
+    box-shadow: 0 0 12px rgba(33, 150, 243, 0.6);
+    animation-delay: 0.4s;
+}
+
+@keyframes heroStatusBlink {
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.5;
+        transform: scale(0.85);
+    }
+}
+
+/* Connection Lines */
+.hero-connection-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 3px;
+    background: linear-gradient(180deg, rgba(7, 116, 255, 0.4) 0%, rgba(7, 116, 255, 0.1) 100%);
+    z-index: 0;
+}
+
+.hero-connection-line-1 {
+    top: 150px;
+    height: 30px;
+}
+
+.hero-connection-line-2 {
+    top: 270px;
+    height: 30px;
+}
+
+/* Data Flow Animation */
+.hero-data-flow {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: #0774FF;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(7, 116, 255, 0.8);
+    animation: heroDataFlow 2s ease-in-out infinite;
+}
+
+.hero-data-flow-2 {
+    animation-delay: 0.5s;
+}
+
+@keyframes heroDataFlow {
+    0% {
+        top: 0;
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+/* Floating Particles */
+.hero-particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: rgba(7, 116, 255, 0.4);
+    border-radius: 50%;
+    animation: heroParticleFloat 8s ease-in-out infinite;
+}
+
+.hero-particle-1 {
+    top: 10%;
+    left: 15%;
+    animation-delay: 0s;
+}
+
+.hero-particle-2 {
+    top: 25%;
+    right: 20%;
+    animation-delay: 1.5s;
+}
+
+.hero-particle-3 {
+    top: 45%;
+    left: 10%;
+    animation-delay: 3s;
+}
+
+.hero-particle-4 {
+    top: 60%;
+    right: 15%;
+    animation-delay: 4.5s;
+}
+
+.hero-particle-5 {
+    top: 75%;
+    left: 25%;
+    animation-delay: 6s;
+}
+
+.hero-particle-6 {
+    top: 85%;
+    right: 25%;
+    animation-delay: 7.5s;
+}
+
+@keyframes heroParticleFloat {
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.6;
+    }
+    50% {
+        transform: translateY(-120px) scale(1.5);
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.6;
+    }
+}
+
+/* Orbiting Icons */
+.hero-orbit-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 500px;
+    pointer-events: none;
+}
+
+.hero-orbit-path {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-orbit-icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #0774FF 0%, #4CAF50 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 5px 20px rgba(7, 116, 255, 0.3);
+    animation: heroOrbitRotate 15s linear infinite;
+}
+
+.hero-orbit-1 .hero-orbit-icon {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.hero-orbit-2 .hero-orbit-icon {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    animation-delay: -5s;
+}
+
+.hero-orbit-3 .hero-orbit-icon {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: -10s;
+}
+
+@keyframes heroOrbitRotate {
+    0% {
+        transform: rotate(0deg) translateX(250px) rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg) translateX(250px) rotate(-360deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .hero-server-stack {
+        height: 400px;
+    }
+    .hero-server-layer {
+        width: 320px;
+        height: 80px;
+    }
+    .hero-server-layer-1 {
+        top: 40px;
+    }
+    .hero-server-layer-2 {
+        top: 150px;
+    }
+    .hero-server-layer-3 {
+        top: 260px;
+    }
+    .hero-connection-line-1 {
+        top: 120px;
+        height: 30px;
+    }
+    .hero-connection-line-2 {
+        top: 230px;
+        height: 30px;
+    }
+    .hero-orbit-container {
+        width: 400px;
+        height: 400px;
+    }
+    .hero-orbit-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-server-stack {
+        height: 350px;
+    }
+    .hero-server-layer {
+        width: 280px;
+        height: 70px;
+    }
+    .hero-server-label {
+        font-size: 12px;
+    }
+    .hero-server-bar {
+        width: 50px;
+        height: 3px;
+    }
+    .hero-status-dot {
+        width: 10px;
+        height: 10px;
+    }
+    .hero-orbit-container {
+        width: 320px;
+        height: 320px;
+    }
+}
